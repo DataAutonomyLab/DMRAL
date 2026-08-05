@@ -1,0 +1,5133 @@
+{
+  "What is the average number of test takers from Fresno schools that opened between 1/1/1980 and 12/31/1980?": {
+    "california_schools#sep#satscores": [
+      "NumTstTakr",
+      "cds"
+    ],
+    "california_schools#sep#schools": [
+      "CDSCode",
+      "OpenDate",
+      "County"
+    ]
+  },
+  "What is the total number of non-chartered schools in the county of Los Angeles with a percent (%) of eligible free meals for grades 1 through 12 that is less than 0.18%?": {
+    "california_schools#sep#frpm": [
+      "CDSCode",
+      "Free Meal Count (K-12)",
+      "Enrollment (K-12)"
+    ],
+    "california_schools#sep#schools": [
+      "CDSCode",
+      "School",
+      "County",
+      "Charter"
+    ]
+  },
+  "How many accounts who choose issuance after transaction are staying in East Bohemia region?": {
+    "financial#sep#district": [
+      "district_id",
+      "A3"
+    ],
+    "financial#sep#account": [
+      "account_id",
+      "district_id",
+      "frequency"
+    ]
+  },
+  "How many accounts who have region in Prague are eligible for loans?": {
+    "financial#sep#loan": [
+      "account_id"
+    ],
+    "financial#sep#district": [
+      "district_id",
+      "A3"
+    ],
+    "financial#sep#account": [
+      "account_id",
+      "district_id"
+    ]
+  },
+  "How many customers who choose statement of weekly issuance are Owner?": {
+    "financial#sep#disp": [
+      "account_id",
+      "type"
+    ],
+    "financial#sep#account": [
+      "account_id",
+      "frequency"
+    ]
+  },
+  "Among the account opened, how many female customers who were born before 1950 and stayed in Sokolov?": {
+    "financial#sep#district": [
+      "district_id",
+      "A2"
+    ],
+    "financial#sep#client": [
+      "client_id",
+      "district_id",
+      "gender",
+      "birth_date"
+    ]
+  },
+  "How many accounts were opened in Litomerice in 1996?": {
+    "financial#sep#district": [
+      "district_id",
+      "A2"
+    ],
+    "financial#sep#account": [
+      "account_id",
+      "district_id",
+      "date"
+    ]
+  },
+  "How many high-level credit cards have \"OWNER\" type of disposition?": {
+    "financial#sep#card": [
+      "card_id",
+      "disp_id",
+      "type"
+    ],
+    "financial#sep#disp": [
+      "disp_id",
+      "type"
+    ]
+  },
+  "How many accounts are there in the district of \"Pisek\"?": {
+    "financial#sep#district": [
+      "district_id",
+      "A2"
+    ],
+    "financial#sep#account": [
+      "account_id",
+      "district_id"
+    ]
+  },
+  "How many female clients' accounts are in the region of South Bohemia?": {
+    "financial#sep#district": [
+      "district_id",
+      "A3"
+    ],
+    "financial#sep#client": [
+      "client_id",
+      "district_id",
+      "gender"
+    ]
+  },
+  "How many 'classic' cards are eligible for loan?": {
+    "financial#sep#card": [
+      "card_id",
+      "disp_id",
+      "type"
+    ],
+    "financial#sep#disp": [
+      "disp_id",
+      "type"
+    ]
+  },
+  "How many male clients in 'Hl.m. Praha' district?": {
+    "financial#sep#district": [
+      "district_id",
+      "A2"
+    ],
+    "financial#sep#client": [
+      "client_id",
+      "district_id",
+      "gender"
+    ]
+  },
+  "How many accounts in Beroun were opened after 1996?": {
+    "financial#sep#district": [
+      "district_id",
+      "A2"
+    ],
+    "financial#sep#account": [
+      "account_id",
+      "district_id",
+      "date"
+    ]
+  },
+  "How many female customers have a junior credit card?": {
+    "financial#sep#disp": [
+      "client_id",
+      "disp_id"
+    ],
+    "financial#sep#client": [
+      "client_id",
+      "gender"
+    ],
+    "financial#sep#card": [
+      "disp_id",
+      "type"
+    ]
+  },
+  "How many clients who choose statement of weekly issuance are Owner?": {
+    "financial#sep#disp": [
+      "account_id",
+      "type"
+    ],
+    "financial#sep#account": [
+      "account_id",
+      "frequency"
+    ]
+  },
+  "In the non-carcinogenic molecules, how many contain chlorine atoms?": {
+    "toxicology#sep#atom": [
+      "molecule_id",
+      "element"
+    ],
+    "toxicology#sep#molecule": [
+      "molecule_id",
+      "label"
+    ]
+  },
+  "In the molecule containing sodium atoms, how many are non-carcinogenic?": {
+    "toxicology#sep#atom": [
+      "molecule_id",
+      "element"
+    ],
+    "toxicology#sep#molecule": [
+      "molecule_id",
+      "label"
+    ]
+  },
+  "How many molecules are carcinogenic and have the bromine element?": {
+    "toxicology#sep#atom": [
+      "molecule_id",
+      "element"
+    ],
+    "toxicology#sep#molecule": [
+      "molecule_id",
+      "label"
+    ]
+  },
+  "What is the percentage of element chlorine in carcinogenic molecules?": {
+    "toxicology#sep#atom": [
+      "element",
+      "molecule_id"
+    ],
+    "toxicology#sep#molecule": [
+      "molecule_id",
+      "label"
+    ]
+  },
+  "How many of the single bond type molecules are non-carcinogenic?": {
+    "toxicology#sep#bond": [
+      "molecule_id",
+      "bond_type"
+    ],
+    "toxicology#sep#molecule": [
+      "molecule_id",
+      "label"
+    ]
+  },
+  "How many atoms belong to the molecule labeled with carcinogenic compounds?": {
+    "toxicology#sep#atom": [
+      "atom_id",
+      "molecule_id"
+    ],
+    "toxicology#sep#molecule": [
+      "molecule_id",
+      "label"
+    ]
+  },
+  "How many atoms belong to the molecule that element is hydrogen and labeled with carcinogenic compound?": {
+    "toxicology#sep#atom": [
+      "atom_id",
+      "molecule_id",
+      "element"
+    ],
+    "toxicology#sep#molecule": [
+      "molecule_id",
+      "label"
+    ]
+  },
+  "How many bonds are created by bonding atoms with chlorine element?": {
+    "toxicology#sep#atom": [
+      "atom_id",
+      "element"
+    ],
+    "toxicology#sep#connected": [
+      "bond_id",
+      "atom_id"
+    ]
+  },
+  "How many molecules without sulphur element is not having double bond?": {
+    "toxicology#sep#atom": [
+      "molecule_id",
+      "element"
+    ],
+    "toxicology#sep#bond": [
+      "molecule_id",
+      "bond_type"
+    ]
+  },
+  "How many elements are contained in bond_id TR001_3_4?": {
+    "toxicology#sep#atom": [
+      "element",
+      "atom_id"
+    ],
+    "toxicology#sep#connected": [
+      "atom_id",
+      "bond_id"
+    ]
+  },
+  "How many carcinogenic molecules that consisted of Nitrogen?": {
+    "toxicology#sep#atom": [
+      "molecule_id",
+      "element"
+    ],
+    "toxicology#sep#molecule": [
+      "molecule_id",
+      "label"
+    ]
+  },
+  "What is the total number of molecules with double bonded oxygen?": {
+    "toxicology#sep#atom": [
+      "molecule_id",
+      "element"
+    ],
+    "toxicology#sep#bond": [
+      "molecule_id",
+      "bond_type"
+    ]
+  },
+  "in molecules with triple bonds, how many of them are not carcinogenic?": {
+    "toxicology#sep#molecule": [
+      "molecule_id",
+      "label"
+    ],
+    "toxicology#sep#bond": [
+      "molecule_id",
+      "bond_type"
+    ]
+  },
+  "How many cards are having future frame version and what are the legality status of these cards?": {
+    "card_games#sep#legalities": [
+      "uuid"
+    ],
+    "card_games#sep#cards": [
+      "id",
+      "uuid",
+      "frameVersion"
+    ]
+  },
+  "Among the sets in the block \"Ice Age\", how many of them have an Italian translation?": {
+    "card_games#sep#set_translations": [
+      "setCode",
+      "language",
+      "translation"
+    ],
+    "card_games#sep#sets": [
+      "id",
+      "code",
+      "block"
+    ]
+  },
+  "How many superheroes have the super power of \"Super Strength\"?": {
+    "superhero#sep#superpower": [
+      "id",
+      "power_name"
+    ],
+    "superhero#sep#hero_power": [
+      "hero_id",
+      "power_id"
+    ]
+  },
+  "How many superheroes are published by Marvel Comics?": {
+    "superhero#sep#publisher": [
+      "id",
+      "publisher_name"
+    ],
+    "superhero#sep#superhero": [
+      "id",
+      "publisher_id"
+    ]
+  },
+  "How many heroes have stealth power?": {
+    "superhero#sep#superpower": [
+      "id",
+      "power_name"
+    ],
+    "superhero#sep#hero_power": [
+      "hero_id",
+      "power_id"
+    ]
+  },
+  "How many American drivers have puncture status.": {
+    "formula_1#sep#drivers": [
+      "driverId",
+      "nationality"
+    ],
+    "formula_1#sep#status": [
+      "statusId",
+      "status"
+    ],
+    "formula_1#sep#results": [
+      "driverId",
+      "statusId"
+    ]
+  },
+  "How many students in the Student_Club are from the College of Engineering?": {
+    "student_club#sep#major": [
+      "major_id",
+      "college"
+    ],
+    "student_club#sep#member": [
+      "member_id",
+      "link_to_major"
+    ]
+  },
+  "Among the students from the Student_Club who attended the event \"Women's Soccer\", how many of them want a T-shirt that's in medium size?": {
+    "student_club#sep#member": [
+      "member_id",
+      "t_shirt_size"
+    ],
+    "student_club#sep#attendance": [
+      "link_to_event",
+      "link_to_member"
+    ],
+    "student_club#sep#event": [
+      "event_id",
+      "event_name"
+    ]
+  },
+  "How many members of the Student_Club have majored Environmental Engineering?\n": {
+    "student_club#sep#major": [
+      "major_id",
+      "major_name"
+    ],
+    "student_club#sep#member": [
+      "member_id",
+      "link_to_major"
+    ]
+  },
+  "Calculate the total average cost that Elijah Allen spent in the events on September and October.": {
+    "student_club#sep#member": [
+      "member_id",
+      "last_name",
+      "first_name"
+    ],
+    "student_club#sep#expense": [
+      "cost",
+      "link_to_member",
+      "expense_date"
+    ]
+  },
+  "For all the club members from \"Business\" major, how many of them wear medium size t-shirt?": {
+    "student_club#sep#major": [
+      "major_id",
+      "major_name"
+    ],
+    "student_club#sep#member": [
+      "member_id",
+      "link_to_major",
+      "t_shirt_size"
+    ]
+  },
+  "How many members attended the \"Women's Soccer\" event?": {
+    "student_club#sep#attendance": [
+      "link_to_member",
+      "link_to_event"
+    ],
+    "student_club#sep#event": [
+      "event_id",
+      "event_name"
+    ]
+  },
+  "How many members of the Student_Club have major in 'Physics Teaching'?": {
+    "student_club#sep#major": [
+      "major_id",
+      "major_name"
+    ],
+    "student_club#sep#member": [
+      "member_id",
+      "link_to_major"
+    ]
+  },
+  "How many members did attend the event 'Community Theater' in 2019?": {
+    "student_club#sep#attendance": [
+      "link_to_member",
+      "link_to_event"
+    ],
+    "student_club#sep#event": [
+      "event_id",
+      "event_name",
+      "event_date"
+    ]
+  },
+  "How many members of Business have the Medium size of tee shirt?": {
+    "student_club#sep#major": [
+      "major_id",
+      "major_name"
+    ],
+    "student_club#sep#member": [
+      "member_id",
+      "link_to_major",
+      "t_shirt_size"
+    ]
+  },
+  "How many members have education major in the College of Education & Human Services?": {
+    "student_club#sep#major": [
+      "major_id",
+      "major_name",
+      "college"
+    ],
+    "student_club#sep#member": [
+      "member_id",
+      "link_to_major",
+      "position"
+    ]
+  },
+  "What is the average amount paid by students in a position other than a member?": {
+    "student_club#sep#member": [
+      "member_id",
+      "position"
+    ],
+    "student_club#sep#expense": [
+      "cost",
+      "link_to_member"
+    ]
+  },
+  "Among the stores that have ordered the book \"Life Without Fear\", how many of them are located in Massachusetts?": {
+    "book_publishing_company#sep#titles": [
+      "title_id"
+    ],
+    "book_publishing_company#sep#sales": [
+      "stor_id",
+      "title_id"
+    ],
+    "book_publishing_company#sep#stores": [
+      "stor_id",
+      "state"
+    ]
+  },
+  "Among the publishers in the USA, how many of them have published books that are over $15?": {
+    "book_publishing_company#sep#publishers": [
+      "pub_id",
+      "country"
+    ],
+    "book_publishing_company#sep#titles": [
+      "pub_id",
+      "price"
+    ]
+  },
+  "How many levels are there left for Diego W Roel to reach if he/she could go to the max level for his/her position?": {
+    "book_publishing_company#sep#employee": [
+      "job_id",
+      "fname",
+      "minit",
+      "lname"
+    ],
+    "book_publishing_company#sep#jobs": [
+      "job_id",
+      "max_lvl"
+    ]
+  },
+  "How many sales did the store in Remulade make?": {
+    "book_publishing_company#sep#sales": [
+      "ord_num",
+      "stor_id"
+    ],
+    "book_publishing_company#sep#stores": [
+      "stor_id",
+      "city"
+    ]
+  },
+  "How many stars did \"Eagle Capital\" received from Little Rock on 2013/4/4?": {
+    "retail_complains#sep#district": [
+      "district_id",
+      "city"
+    ],
+    "retail_complains#sep#reviews": [
+      "Stars",
+      "district_id",
+      "Product",
+      "Date"
+    ]
+  },
+  "How many Credit Card complaints did Sharon handle?": {
+    "retail_complains#sep#events": [
+      "Complaint ID",
+      "Product"
+    ],
+    "retail_complains#sep#callcenterlogs": [
+      "Complaint ID",
+      "server"
+    ]
+  },
+  "What is the average number of stars given by Oregon clients in their reviews?": {
+    "retail_complains#sep#reviews": [
+      "Stars",
+      "district_id"
+    ],
+    "retail_complains#sep#district": [
+      "state_abbrev",
+      "district_id"
+    ],
+    "retail_complains#sep#state": [
+      "StateCode",
+      "State"
+    ]
+  },
+  "Among the female clients, how many of them have a complaint with a priority of 1?": {
+    "retail_complains#sep#client": [
+      "client_id",
+      "sex"
+    ],
+    "retail_complains#sep#callcenterlogs": [
+      "rand client",
+      "priority"
+    ]
+  },
+  "How many clients who live in New York City have the complaint outcome as \"AGENT\"?": {
+    "retail_complains#sep#client": [
+      "client_id",
+      "city"
+    ],
+    "retail_complains#sep#callcenterlogs": [
+      "rand client",
+      "outcome"
+    ]
+  },
+  "What is the average age of clients whose complaint type is \"TT\"?": {
+    "retail_complains#sep#client": [
+      "age",
+      "client_id"
+    ],
+    "retail_complains#sep#callcenterlogs": [
+      "rand client",
+      "type"
+    ]
+  },
+  "In reviews for the Eagle National Bank product, how many of the 5 star reviews where from Nashville, Tennessee?": {
+    "retail_complains#sep#reviews": [
+      "district_id",
+      "Product",
+      "Stars"
+    ],
+    "retail_complains#sep#district": [
+      "district_id",
+      "city",
+      "state_abbrev"
+    ]
+  },
+  "In reviews of product with 5 stars, what is the percentage of the reviews coming from the division of East North Central?": {
+    "retail_complains#sep#reviews": [
+      "district_id",
+      "Stars"
+    ],
+    "retail_complains#sep#district": [
+      "division",
+      "district_id"
+    ]
+  },
+  "In how many movie does Dariusz Wolski work as the director of photography?": {
+    "movies_4#sep#movie_crew": [
+      "movie_id",
+      "person_id",
+      "job"
+    ],
+    "movies_4#sep#person": [
+      "person_id",
+      "person_name"
+    ]
+  },
+  "How many movies were directed by Michael Bay?": {
+    "movies_4#sep#movie_crew": [
+      "movie_id",
+      "person_id",
+      "job"
+    ],
+    "movies_4#sep#person": [
+      "person_id",
+      "person_name"
+    ]
+  },
+  "Show the total number of keywords of the movie \"I Hope They Serve Beer in Hell\".": {
+    "movies_4#sep#movie": [
+      "movie_id",
+      "title"
+    ],
+    "movies_4#sep#movie_keywords": [
+      "keyword_id",
+      "movie_id"
+    ]
+  },
+  "Tell the number of movies made by Paramount Animation.": {
+    "movies_4#sep#movie_company": [
+      "movie_id",
+      "company_id"
+    ],
+    "movies_4#sep#production_company": [
+      "company_id",
+      "company_name"
+    ]
+  },
+  "How many female characters are there in the movie \"Spider-Man 3\"?": {
+    "movies_4#sep#movie": [
+      "movie_id",
+      "title"
+    ],
+    "movies_4#sep#gender": [
+      "gender_id",
+      "gender"
+    ],
+    "movies_4#sep#movie_cast": [
+      "movie_id",
+      "gender_id"
+    ]
+  },
+  "How many producers does the movie \"The Amityville Horror\" have?": {
+    "movies_4#sep#movie": [
+      "movie_id",
+      "title"
+    ],
+    "movies_4#sep#movie_crew": [
+      "person_id",
+      "movie_id",
+      "job"
+    ]
+  },
+  "Give the number of movies with \"saving the world\" as the keyword.": {
+    "movies_4#sep#keyword": [
+      "keyword_id",
+      "keyword_name"
+    ],
+    "movies_4#sep#movie_keywords": [
+      "movie_id",
+      "keyword_id"
+    ]
+  },
+  "What is the percentage of male characters in the movie \"Bride Wars\"?": {
+    "movies_4#sep#movie": [
+      "movie_id",
+      "title"
+    ],
+    "movies_4#sep#gender": [
+      "gender",
+      "gender_id"
+    ],
+    "movies_4#sep#movie_cast": [
+      "movie_id",
+      "gender_id"
+    ]
+  },
+  "How many movies did Universal Studios release?": {
+    "movies_4#sep#movie_company": [
+      "movie_id",
+      "company_id"
+    ],
+    "movies_4#sep#production_company": [
+      "company_id",
+      "company_name"
+    ]
+  },
+  "How many movies released in 1995 did Quentin Tarantino appear in?": {
+    "movies_4#sep#movie": [
+      "movie_id",
+      "release_date"
+    ],
+    "movies_4#sep#movie_cast": [
+      "movie_id",
+      "person_id"
+    ],
+    "movies_4#sep#person": [
+      "person_id",
+      "person_name"
+    ]
+  },
+  "How many horror movies are there?": {
+    "movies_4#sep#genre": [
+      "genre_id",
+      "genre_name"
+    ],
+    "movies_4#sep#movie_genres": [
+      "movie_id",
+      "genre_id"
+    ]
+  },
+  "How many films released between 1/2/1990 and 12/30/2000 starred Uma Thurman?": {
+    "movies_4#sep#movie": [
+      "movie_id",
+      "release_date"
+    ],
+    "movies_4#sep#movie_cast": [
+      "movie_id",
+      "person_id"
+    ],
+    "movies_4#sep#person": [
+      "person_id",
+      "person_name"
+    ]
+  },
+  "Accumulate the budget of the movie titles with the keyword of \"video game\".": {
+    "movies_4#sep#movie": [
+      "budget",
+      "movie_id"
+    ],
+    "movies_4#sep#keyword": [
+      "keyword_id",
+      "keyword_name"
+    ],
+    "movies_4#sep#movie_keywords": [
+      "movie_id",
+      "keyword_id"
+    ]
+  },
+  "For movies with the keyword of \"civil war\", calculate the average revenue generated by these movies.": {
+    "movies_4#sep#movie": [
+      "revenue",
+      "movie_id"
+    ],
+    "movies_4#sep#keyword": [
+      "keyword_id",
+      "keyword_name"
+    ],
+    "movies_4#sep#movie_keywords": [
+      "movie_id",
+      "keyword_id"
+    ]
+  },
+  "Calculate the revenues made by Fantasy Films and Live Entertainment.": {
+    "movies_4#sep#movie": [
+      "movie_id",
+      "revenue"
+    ],
+    "movies_4#sep#movie_company": [
+      "company_id",
+      "movie_id"
+    ],
+    "movies_4#sep#production_company": [
+      "company_id",
+      "company_name"
+    ]
+  },
+  "What is the average revenue made by Latin movies?": {
+    "movies_4#sep#movie": [
+      "revenue",
+      "movie_id"
+    ],
+    "movies_4#sep#movie_languages": [
+      "movie_id",
+      "language_id"
+    ],
+    "movies_4#sep#language": [
+      "language_id",
+      "language_name"
+    ]
+  },
+  "How many movies were produced by \"Eddie Murphy Productions\"?": {
+    "movies_4#sep#movie_company": [
+      "movie_id",
+      "company_id"
+    ],
+    "movies_4#sep#production_company": [
+      "company_id",
+      "company_name"
+    ]
+  },
+  "How many movies have \"vi\" as their language code?": {
+    "movies_4#sep#movie_languages": [
+      "movie_id",
+      "language_id"
+    ],
+    "movies_4#sep#language": [
+      "language_id",
+      "language_code"
+    ]
+  },
+  "Provide the average revenue of all the French movies.": {
+    "movies_4#sep#movie": [
+      "revenue",
+      "movie_id"
+    ],
+    "movies_4#sep#production_country": [
+      "movie_id",
+      "COUNTry_id"
+    ],
+    "movies_4#sep#country": [
+      "COUNTry_id",
+      "COUNTry_name"
+    ]
+  },
+  "Find the difference in percentage of the movies under keywords of \"woman director\" and \"independent film\".": {
+    "movies_4#sep#keyword": [
+      "keyword_name",
+      "keyword_id"
+    ],
+    "movies_4#sep#movie_keywords": [
+      "keyword_id"
+    ]
+  },
+  "How many adventure movies are there that were released in 2000?": {
+    "movies_4#sep#movie": [
+      "movie_id",
+      "release_date"
+    ],
+    "movies_4#sep#genre": [
+      "genre_id",
+      "genre_name"
+    ],
+    "movies_4#sep#movie_genres": [
+      "movie_id",
+      "genre_id"
+    ]
+  },
+  "How many production companies made more than 150 movies?": {
+    "movies_4#sep#movie_company": [
+      "company_id"
+    ],
+    "movies_4#sep#production_company": [
+      "company_name",
+      "company_id"
+    ]
+  },
+  "How many movies starring Morgan Freeman are suggested by parental guidance?": {
+    "movie#sep#movie": [
+      "MovieID",
+      "MPAA Rating"
+    ],
+    "movie#sep#characters": [
+      "MovieID",
+      "ActorID"
+    ],
+    "movie#sep#actor": [
+      "ActorID",
+      "Name"
+    ]
+  },
+  "How many movies star a male African American actor?": {
+    "movie#sep#characters": [
+      "ActorID"
+    ],
+    "movie#sep#actor": [
+      "ActorID",
+      "Gender",
+      "Ethnicity"
+    ]
+  },
+  "How many movies has the highest networth actor acted in?": {
+    "movie#sep#characters": [
+      "ActorID"
+    ],
+    "movie#sep#actor": [
+      "ActorID",
+      "NetWorth"
+    ]
+  },
+  "What is the percentage of the USA actors that showed up in the credit list of movie \"Mrs. Doubtfire\"?": {
+    "movie#sep#movie": [
+      "MovieID",
+      "Title"
+    ],
+    "movie#sep#characters": [
+      "MovieID",
+      "ActorID"
+    ],
+    "movie#sep#actor": [
+      "ActorID",
+      "Birth Country"
+    ]
+  },
+  "What is the percentage of the actors that showed up in the credit list of movie \"Dawn of the Planet of the Apes\" that were born after \"1970/1/1\"?": {
+    "movie#sep#movie": [
+      "MovieID",
+      "Title"
+    ],
+    "movie#sep#characters": [
+      "MovieID",
+      "ActorID"
+    ],
+    "movie#sep#actor": [
+      "ActorID",
+      "Date of Birth"
+    ]
+  },
+  "In romantic movies, how many of them starred by John Travolta?": {
+    "movie#sep#movie": [
+      "MovieID",
+      "Genre"
+    ],
+    "movie#sep#characters": [
+      "MovieID",
+      "ActorID"
+    ],
+    "movie#sep#actor": [
+      "ActorID",
+      "Name"
+    ]
+  },
+  "Count the male actors born in USA that starred in Ghost.": {
+    "movie#sep#movie": [
+      "MovieID",
+      "Title"
+    ],
+    "movie#sep#characters": [
+      "MovieID",
+      "ActorID"
+    ],
+    "movie#sep#actor": [
+      "ActorID",
+      "Gender",
+      "Birth Country"
+    ]
+  },
+  "How many research assistants does Sauveur Skyme have?": {
+    "cs_semester#sep#ra": [
+      "student_id",
+      "prof_id"
+    ],
+    "cs_semester#sep#prof": [
+      "prof_id",
+      "first_name",
+      "last_name"
+    ]
+  },
+  "How many research assistants of Ogdon Zywicki have an average salary?": {
+    "cs_semester#sep#ra": [
+      "prof_id",
+      "salary"
+    ],
+    "cs_semester#sep#prof": [
+      "prof_id",
+      "first_name",
+      "last_name"
+    ]
+  },
+  "Among the professors who have more than 3 research assistants, how many of them are male?": {
+    "cs_semester#sep#ra": [
+      "prof_id",
+      "student_id"
+    ],
+    "cs_semester#sep#prof": [
+      "prof_id",
+      "gender"
+    ]
+  },
+  "Among the students who took the course Machine Learning Theory, how many of them are undergraduates?": {
+    "cs_semester#sep#student": [
+      "student_id",
+      "type"
+    ],
+    "cs_semester#sep#course": [
+      "course_id",
+      "name"
+    ],
+    "cs_semester#sep#registration": [
+      "student_id",
+      "course_id"
+    ]
+  },
+  "How many students took the hardest course?": {
+    "cs_semester#sep#course": [
+      "course_id",
+      "diff"
+    ],
+    "cs_semester#sep#registration": [
+      "student_id",
+      "course_id"
+    ]
+  },
+  "How many courses does Alvera McQuillin take?": {
+    "cs_semester#sep#student": [
+      "student_id",
+      "f_name",
+      "l_name"
+    ],
+    "cs_semester#sep#registration": [
+      "course_id",
+      "student_id"
+    ]
+  },
+  "How many students got an A in Applied Deep Learning?": {
+    "cs_semester#sep#course": [
+      "course_id",
+      "name"
+    ],
+    "cs_semester#sep#registration": [
+      "student_id",
+      "course_id",
+      "grade"
+    ]
+  },
+  "How many students does Ogdon Zywicki advise?": {
+    "cs_semester#sep#ra": [
+      "student_id",
+      "prof_id"
+    ],
+    "cs_semester#sep#prof": [
+      "prof_id",
+      "first_name",
+      "last_name"
+    ]
+  },
+  "Among the students with high salary, what is total number of students with a GPA higher than 3?": {
+    "cs_semester#sep#student": [
+      "student_id",
+      "gpa"
+    ],
+    "cs_semester#sep#ra": [
+      "student_id",
+      "salary"
+    ]
+  },
+  "In students with a grade of B, how many of them have an intellegence level of 3?": {
+    "cs_semester#sep#student": [
+      "student_id",
+      "intelligence"
+    ],
+    "cs_semester#sep#registration": [
+      "student_id",
+      "grade"
+    ]
+  },
+  "Among students with low salary, how many of them have a gpa of 3.5?": {
+    "cs_semester#sep#student": [
+      "student_id",
+      "gpa"
+    ],
+    "cs_semester#sep#ra": [
+      "student_id",
+      "salary"
+    ]
+  },
+  "Among the professors with a teachability of 3 and below, what is the percentage of their student advisees with a low salary?": {
+    "cs_semester#sep#ra": [
+      "salary",
+      "prof_id"
+    ],
+    "cs_semester#sep#prof": [
+      "prof_id",
+      "teachingability"
+    ]
+  },
+  "Among students that gave satisfaction of value 4 for the course named \"Statistical Learning\", how many of them have a gpa of 3.8?": {
+    "cs_semester#sep#student": [
+      "student_id",
+      "gpa"
+    ],
+    "cs_semester#sep#course": [
+      "course_id",
+      "name"
+    ],
+    "cs_semester#sep#registration": [
+      "student_id",
+      "course_id",
+      "sat"
+    ]
+  },
+  "Among the students with a capability below 3, what is the difference of undergraduate students from research postgraduate students?": {
+    "cs_semester#sep#student": [
+      "student_id",
+      "type"
+    ],
+    "cs_semester#sep#ra": [
+      "student_id",
+      "capability"
+    ]
+  },
+  "How many users are there in the Home Decoration category?": {
+    "talkingdata#sep#label_categories": [
+      "label_id",
+      "category"
+    ],
+    "talkingdata#sep#app_labels": [
+      "app_id",
+      "label_id"
+    ]
+  },
+  "How many female users use ZenFone 5 devices?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model"
+    ],
+    "talkingdata#sep#gender_age": [
+      "gender",
+      "device_id"
+    ]
+  },
+  "How many users belong to the MOBA category?": {
+    "talkingdata#sep#label_categories": [
+      "label_id",
+      "category"
+    ],
+    "talkingdata#sep#app_labels": [
+      "app_id",
+      "label_id"
+    ]
+  },
+  "How many events did the 88-years-old male users participate on 4th May,2016?": {
+    "talkingdata#sep#events": [
+      "event_id",
+      "device_id",
+      "timestamp"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender",
+      "age"
+    ]
+  },
+  "How many app IDs were included under science fiction category?": {
+    "talkingdata#sep#label_categories": [
+      "label_id",
+      "category"
+    ],
+    "talkingdata#sep#app_labels": [
+      "app_id",
+      "label_id"
+    ]
+  },
+  "Among the users who use a Galaxy Note 2, how many of them are female?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender"
+    ]
+  },
+  "How many app users belong to the category of Securities?": {
+    "talkingdata#sep#label_categories": [
+      "label_id",
+      "category"
+    ],
+    "talkingdata#sep#app_labels": [
+      "app_id",
+      "label_id"
+    ]
+  },
+  "Among the users who uses a vivo device, how many of them are female and under 30?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "phone_brand"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender",
+      "age"
+    ]
+  },
+  "How many users in user group M23-26 use a vivo device?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "phone_brand"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "group"
+    ]
+  },
+  "What is the average age of all the vivo device users?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "phone_brand"
+    ],
+    "talkingdata#sep#gender_age": [
+      "age",
+      "device_id"
+    ]
+  },
+  "How many users belong to \"Financial Information\" category?": {
+    "talkingdata#sep#label_categories": [
+      "label_id",
+      "category"
+    ],
+    "talkingdata#sep#app_labels": [
+      "app_id",
+      "label_id"
+    ]
+  },
+  "How many users belong to \"game-Art Style\" category?": {
+    "talkingdata#sep#label_categories": [
+      "label_id",
+      "category"
+    ],
+    "talkingdata#sep#app_labels": [
+      "app_id",
+      "label_id"
+    ]
+  },
+  "Provide the total number of the male users that use OPPO as their phone brand.": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "phone_brand"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender"
+    ]
+  },
+  "How many male users use the Galaxy Ace Plus model?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender"
+    ]
+  },
+  "Give the number of \"game-Fishing\" apps.": {
+    "talkingdata#sep#label_categories": [
+      "label_id",
+      "category"
+    ],
+    "talkingdata#sep#app_labels": [
+      "app_id",
+      "label_id"
+    ]
+  },
+  "State the number of the \"魅蓝Note 2\" users who are in the \"F29-32\" group.": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "group"
+    ]
+  },
+  "Give the number of female users of \"E派\" brand devices.": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "phone_brand"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender"
+    ]
+  },
+  "How many male users of the \"Galaxy S5\" device model?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender"
+    ]
+  },
+  "How many categories in total do the app users who were not active when event no.2 happened belong to?": {
+    "talkingdata#sep#app_events": [
+      "app_id",
+      "event_id",
+      "is_active"
+    ],
+    "talkingdata#sep#label_categories": [
+      "category",
+      "label_id"
+    ],
+    "talkingdata#sep#app_labels": [
+      "label_id",
+      "app_id"
+    ]
+  },
+  "How many events have happened on the device of the youngest female user?": {
+    "talkingdata#sep#events": [
+      "event_id",
+      "device_id"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender",
+      "age"
+    ]
+  },
+  "Among the devices on which an event happened on 2016/5/1, how many of them are used by a male user?": {
+    "talkingdata#sep#events": [
+      "device_id",
+      "timestamp"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender"
+    ]
+  },
+  "What is the average age of the female users who uses a vivo device?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "phone_brand"
+    ],
+    "talkingdata#sep#gender_age": [
+      "age",
+      "device_id",
+      "gender"
+    ]
+  },
+  "How many females use ZUK Z1 phones in the age group under 23?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model",
+      "phone_brand"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender",
+      "group"
+    ]
+  },
+  "How many users who are under 30 years old use device model of Galaxy Note 2?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "age"
+    ]
+  },
+  "How many female users use device model of MI 3?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender"
+    ]
+  },
+  "Among the male users, how many users use device model of Desire 820?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender"
+    ]
+  },
+  "Among the users who are above 20, how many users use device model of ELIFE E7 Mini?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "age"
+    ]
+  },
+  "State the number of users who are under 50 and above 20 use device model of Galaxy Premier.": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "age"
+    ]
+  },
+  "Give the number of male users who use phone branded HTC.": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "phone_brand"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender"
+    ]
+  },
+  "How many users who are between 20 and 60 use phone brand of TCL?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "phone_brand"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "age"
+    ]
+  },
+  "How many people over the age of 50 do not have HTC One M8 Eye phones?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model",
+      "phone_brand"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "age"
+    ]
+  },
+  "How many users belong to the same behavior category as comics?": {
+    "talkingdata#sep#label_categories": [
+      "label_id",
+      "category"
+    ],
+    "talkingdata#sep#app_labels": [
+      "app_id",
+      "label_id"
+    ]
+  },
+  "How many male users have the log of events at the same longitude of 114?": {
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender"
+    ],
+    "talkingdata#sep#events_relevant": [
+      "device_id",
+      "longitude"
+    ]
+  },
+  "How many of the apps belong in the \"Equity Fund\" category?": {
+    "talkingdata#sep#label_categories": [
+      "label_id",
+      "category"
+    ],
+    "talkingdata#sep#app_labels": [
+      "app_id",
+      "label_id"
+    ]
+  },
+  "How many male users have a Galaxy Note 3?": {
+    "talkingdata#sep#phone_brand_device_model2": [
+      "device_id",
+      "device_model"
+    ],
+    "talkingdata#sep#gender_age": [
+      "device_id",
+      "gender"
+    ]
+  },
+  "How many keywords are there for season 9, episode 23 of law_and_order?": {
+    "law_episode#sep#keyword": [
+      "episode_id",
+      "keyword"
+    ],
+    "law_episode#sep#episode": [
+      "episode_id",
+      "season",
+      "episode"
+    ]
+  },
+  "How many keywords are there in the episode Disciple?": {
+    "law_episode#sep#keyword": [
+      "keyword",
+      "episode_id"
+    ],
+    "law_episode#sep#episode": [
+      "episode_id",
+      "title"
+    ]
+  },
+  "How many nominations did Law and Order season 9, episode 20 get?": {
+    "law_episode#sep#award": [
+      "award_id",
+      "episode_id",
+      "series"
+    ],
+    "law_episode#sep#episode": [
+      "episode_id",
+      "season",
+      "episode"
+    ]
+  },
+  "How many awards has Rene Balcer been nominated for?": {
+    "law_episode#sep#person": [
+      "person_id",
+      "name"
+    ],
+    "law_episode#sep#award": [
+      "award_id",
+      "person_id"
+    ]
+  },
+  "How many times is the number of keywords in \"Refuge: Part 1\" episode than \"Shield\" episode?": {
+    "law_episode#sep#keyword": [
+      "episode_id"
+    ],
+    "law_episode#sep#episode": [
+      "title",
+      "episode_id"
+    ]
+  },
+  "How many awards has Julia Roberts been nominated for?": {
+    "law_episode#sep#person": [
+      "person_id",
+      "name"
+    ],
+    "law_episode#sep#award": [
+      "award_id",
+      "person_id",
+      "result"
+    ]
+  },
+  "How many people, who were born in Canada, won an award in 1999?": {
+    "law_episode#sep#person": [
+      "person_id",
+      "birth_country"
+    ],
+    "law_episode#sep#award": [
+      "person_id",
+      "year"
+    ]
+  },
+  "How many times did the episode titled \"Agony\" win an award?": {
+    "law_episode#sep#award": [
+      "award_id",
+      "episode_id",
+      "result"
+    ],
+    "law_episode#sep#episode": [
+      "episode_id",
+      "title"
+    ]
+  },
+  "How many awards did the \"Agony\" win?": {
+    "law_episode#sep#award": [
+      "award",
+      "episode_id",
+      "result"
+    ],
+    "law_episode#sep#episode": [
+      "episode_id",
+      "title"
+    ]
+  },
+  "How many times was episode 20 of the Law and Order series nominated for the Primetime Emmy Awards in 1999?": {
+    "law_episode#sep#award": [
+      "award_id",
+      "episode_id",
+      "year",
+      "result",
+      "organization"
+    ],
+    "law_episode#sep#episode": [
+      "episode_id",
+      "episode",
+      "series"
+    ]
+  },
+  "How many people from Canada are nominated for an award?": {
+    "law_episode#sep#person": [
+      "person_id",
+      "birth_country"
+    ],
+    "law_episode#sep#award": [
+      "person_id"
+    ]
+  },
+  "How many allergies does Mrs. Saundra Monahan have?": {
+    "synthea#sep#allergies": [
+      "code",
+      "PATIENT"
+    ],
+    "synthea#sep#patients": [
+      "patient",
+      "prefix",
+      "first",
+      "last"
+    ]
+  },
+  "What is the total number of Asian patients who are allergic to peanuts?": {
+    "synthea#sep#allergies": [
+      "PATIENT",
+      "DESCRIPTION"
+    ],
+    "synthea#sep#patients": [
+      "patient",
+      "race"
+    ]
+  },
+  "How many times did Keven Kuhn receive DTaP immunization?": {
+    "synthea#sep#immunizations": [
+      "CODE",
+      "PATIENT",
+      "DESCRIPTION"
+    ],
+    "synthea#sep#patients": [
+      "patient",
+      "first",
+      "last"
+    ]
+  },
+  "How many of the male patients are allergic to house dust mites?": {
+    "synthea#sep#allergies": [
+      "PATIENT",
+      "DESCRIPTION"
+    ],
+    "synthea#sep#patients": [
+      "patient",
+      "gender"
+    ]
+  },
+  "How many women need to take 'Nitroglycerin 0.4 MG/ACTUAT [Nitrolingual]'?": {
+    "synthea#sep#patients": [
+      "patient",
+      "gender"
+    ],
+    "synthea#sep#medications": [
+      "PATIENT",
+      "DESCRIPTION"
+    ]
+  },
+  "From 7/9/2010 to 10/29/2013, how many black patients were immunized with the meningococcal MCV4P vaccine?": {
+    "synthea#sep#immunizations": [
+      "PATIENT",
+      "DESCRIPTION",
+      "DATE"
+    ],
+    "synthea#sep#patients": [
+      "patient",
+      "race"
+    ]
+  },
+  "How many male patients have been described as immune to quadrivalent HPV?": {
+    "synthea#sep#immunizations": [
+      "PATIENT",
+      "DESCRIPTION"
+    ],
+    "synthea#sep#patients": [
+      "patient",
+      "gender"
+    ]
+  },
+  "How many different orders with a total price greater than 4000 are cancelled?": {
+    "car_retails#sep#orderdetails": [
+      "orderNumber",
+      "quantityOrdered",
+      "priceEach"
+    ],
+    "car_retails#sep#orders": [
+      "orderNumber",
+      "status"
+    ]
+  },
+  "How many Planes orders were there?": {
+    "car_retails#sep#products": [
+      "productCode",
+      "productLine"
+    ],
+    "car_retails#sep#orderdetails": [
+      "productCode"
+    ]
+  },
+  "How many customers have an employee who reports to William Patterson as their sales representitive?": {
+    "car_retails#sep#customers": [
+      "customerNumber",
+      "salesRepEmployeeNumber"
+    ],
+    "car_retails#sep#employees": [
+      "employeeNumber",
+      "firstName",
+      "lastName"
+    ]
+  },
+  "How many sales representitives are based in the offices in the USA?": {
+    "car_retails#sep#employees": [
+      "employeeNumber",
+      "officeCode",
+      "jobTitle"
+    ],
+    "car_retails#sep#offices": [
+      "officeCode",
+      "country"
+    ]
+  },
+  "In how many counties is there a street called Appian Way?": {
+    "restaurant#sep#geographic": [
+      "county",
+      "city"
+    ],
+    "restaurant#sep#location": [
+      "city",
+      "street_name"
+    ]
+  },
+  "Calculate the average rating of reviews for restaurants in Santa Cruz County.": {
+    "restaurant#sep#geographic": [
+      "city",
+      "county"
+    ],
+    "restaurant#sep#generalinfo": [
+      "city",
+      "review"
+    ]
+  },
+  "How many Thai restaurants can be found in San Pablo Ave, Albany?": {
+    "restaurant#sep#location": [
+      "id_restaurant",
+      "street_name"
+    ],
+    "restaurant#sep#generalinfo": [
+      "id_restaurant",
+      "food_type",
+      "city"
+    ]
+  },
+  "How many labels of the restaurant have an unknown country?": {
+    "restaurant#sep#geographic": [
+      "city",
+      "county"
+    ],
+    "restaurant#sep#generalinfo": [
+      "label",
+      "city"
+    ]
+  },
+  "Among all indian restaurants in Castro St., Mountainview, how many of them is about cookhouse in their label?": {
+    "restaurant#sep#location": [
+      "id_restaurant",
+      "street_name",
+      "city"
+    ],
+    "restaurant#sep#generalinfo": [
+      "id_restaurant",
+      "food_type",
+      "label"
+    ]
+  },
+  "Among all asian restaurants in N. Milpitas Blvd., Milpitas, how many of them have restaurant ID greater than 385?": {
+    "restaurant#sep#location": [
+      "id_restaurant",
+      "street_name"
+    ],
+    "restaurant#sep#generalinfo": [
+      "id_restaurant",
+      "city",
+      "food_type"
+    ]
+  },
+  "How many Indian restaurants are there in the Los Angeles area?": {
+    "restaurant#sep#geographic": [
+      "city",
+      "region"
+    ],
+    "restaurant#sep#generalinfo": [
+      "city",
+      "food_type"
+    ]
+  },
+  "How many types of restaurants are there in the Yosemite and Mono Lake area?": {
+    "restaurant#sep#geographic": [
+      "city",
+      "region"
+    ],
+    "restaurant#sep#generalinfo": [
+      "city",
+      "food_type"
+    ]
+  },
+  "In the database, how many times is the number of Indian cities to the South African cities?": {
+    "soccer_2016#sep#city": [
+      "Country_Id"
+    ],
+    "soccer_2016#sep#country": [
+      "Country_Id",
+      "Country_Name"
+    ]
+  },
+  "How many cities are located in South Africa?": {
+    "soccer_2016#sep#city": [
+      "Country_id"
+    ],
+    "soccer_2016#sep#country": [
+      "Country_Name",
+      "Country_Id"
+    ]
+  },
+  "How many tags does the release \"city funk\" have？": {
+    "music_tracker#sep#tags": [
+      "tag",
+      "id"
+    ],
+    "music_tracker#sep#torrents": [
+      "id",
+      "groupName"
+    ]
+  },
+  "How many releases by the artist michael jackson are tagged \"pop\"?": {
+    "music_tracker#sep#tags": [
+      "id",
+      "tag"
+    ],
+    "music_tracker#sep#torrents": [
+      "groupName",
+      "id",
+      "artist"
+    ]
+  },
+  "Among the releases that were released in 2000, how many of them were released as an album and tagged \"pop\"?": {
+    "music_tracker#sep#tags": [
+      "id",
+      "tag"
+    ],
+    "music_tracker#sep#torrents": [
+      "groupName",
+      "id",
+      "releaseType",
+      "groupYear"
+    ]
+  },
+  "How many singles were released between 1979 and 1981 labeled as \"soul\"?": {
+    "music_tracker#sep#tags": [
+      "tag",
+      "id"
+    ],
+    "music_tracker#sep#torrents": [
+      "id",
+      "groupYear",
+      "releaseType"
+    ]
+  },
+  "How many christmas albums were released in 2004?": {
+    "music_tracker#sep#tags": [
+      "id",
+      "tag"
+    ],
+    "music_tracker#sep#torrents": [
+      "id",
+      "groupYear",
+      "releaseType"
+    ]
+  },
+  "Among the countries with note on the series code SM.POP.TOTL, how many of them are in the low-income group?": {
+    "world_development_indicators#sep#countrynotes": [
+      "Countrycode",
+      "Seriescode"
+    ],
+    "world_development_indicators#sep#country": [
+      "Countrycode",
+      "IncomeGroup"
+    ]
+  },
+  "How many low-income countries under the lending category of the International Development Associations have a note on the series code SM.POP.TOTL?": {
+    "world_development_indicators#sep#countrynotes": [
+      "Countrycode",
+      "Seriescode"
+    ],
+    "world_development_indicators#sep#country": [
+      "Countrycode",
+      "LendingCategory",
+      "IncomeGroup"
+    ]
+  },
+  "Among the countries in the High income: OECD group whose currency unit is Euro, how many of them have a note on the series code SP.DYN.AMRT.FE?": {
+    "world_development_indicators#sep#countrynotes": [
+      "Countrycode",
+      "Seriescode"
+    ],
+    "world_development_indicators#sep#country": [
+      "Countrycode",
+      "IncomeGroup",
+      "CurrencyUnit"
+    ]
+  },
+  "How many footnotes did Aruba got on different series code in the year 2002?": {
+    "world_development_indicators#sep#country": [
+      "CountryCode",
+      "ShortName"
+    ],
+    "world_development_indicators#sep#footnotes": [
+      "SeriesCode",
+      "Countrycode",
+      "Year"
+    ]
+  },
+  "For how many consecutive years did Aruba get a footnote on the series code BX.KLT.DINV.CD.WD?": {
+    "world_development_indicators#sep#country": [
+      "CountryCode",
+      "ShortName"
+    ],
+    "world_development_indicators#sep#footnotes": [
+      "Year",
+      "Countrycode",
+      "Seriescode"
+    ]
+  },
+  "Among the users who gave a rating of 5, how many of them are male?": {
+    "movielens#sep#u2base": [
+      "userid",
+      "rating"
+    ],
+    "movielens#sep#users": [
+      "userid",
+      "u_gender"
+    ]
+  },
+  "How many movies from the USA which user rating is less than 3?": {
+    "movielens#sep#u2base": [
+      "movieid",
+      "rating"
+    ],
+    "movielens#sep#movies": [
+      "movieid",
+      "country"
+    ]
+  },
+  "Among the movies from France, how many of them are drama?": {
+    "movielens#sep#movies2directors": [
+      "movieid",
+      "genre"
+    ],
+    "movielens#sep#movies": [
+      "movieid",
+      "country"
+    ]
+  },
+  "Among the most rated UK movies, how many of them has running time of less than 2?": {
+    "movielens#sep#u2base": [
+      "movieid",
+      "rating"
+    ],
+    "movielens#sep#movies": [
+      "movieid",
+      "country",
+      "runningtime"
+    ]
+  },
+  "How many female actors acted in the movies of year 4?": {
+    "movielens#sep#movies2actors": [
+      "actorid",
+      "movieid"
+    ],
+    "movielens#sep#movies": [
+      "movieid",
+      "year"
+    ],
+    "movielens#sep#actors": [
+      "actorid",
+      "a_gender"
+    ]
+  },
+  "Among the action movies from the USA, how many of them are not in English?": {
+    "movielens#sep#movies2directors": [
+      "movieid",
+      "genre"
+    ],
+    "movielens#sep#movies": [
+      "movieid",
+      "country",
+      "isEnglish"
+    ]
+  },
+  "Among divergent movies that got the highest rating, how many of them are from the UK?": {
+    "movielens#sep#u2base": [
+      "movieid",
+      "rating"
+    ],
+    "movielens#sep#movies": [
+      "movieid",
+      "country"
+    ]
+  },
+  "How many different female users have rated movies from France?": {
+    "movielens#sep#u2base": [
+      "userid",
+      "movieid"
+    ],
+    "movielens#sep#movies": [
+      "movieid",
+      "country"
+    ],
+    "movielens#sep#users": [
+      "userid",
+      "u_gender"
+    ]
+  },
+  "What is the highest average rating for action movies made in the USA?": {
+    "movielens#sep#movies2directors": [
+      "movieid",
+      "genre"
+    ],
+    "movielens#sep#u2base": [
+      "rating",
+      "movieid"
+    ],
+    "movielens#sep#movies": [
+      "movieid",
+      "country"
+    ]
+  },
+  "Among the films directed by directors who direct the best, how many of them have an average rating of over 3.5?": {
+    "movielens#sep#directors": [
+      "directorid",
+      "d_quality"
+    ],
+    "movielens#sep#u2base": [
+      "movieid",
+      "rating"
+    ],
+    "movielens#sep#movies2directors": [
+      "movieid",
+      "directorid"
+    ]
+  },
+  "How many drama movie with the rating of 3?": {
+    "movielens#sep#movies2directors": [
+      "movieid",
+      "genre"
+    ],
+    "movielens#sep#u2base": [
+      "movieid",
+      "rating"
+    ]
+  },
+  "How many actors have acted in both US or UK films?": {
+    "movielens#sep#movies2actors": [
+      "actorid",
+      "movieid"
+    ],
+    "movielens#sep#movies": [
+      "movieid",
+      "country"
+    ]
+  },
+  "How many directors with average revenue of 4 have made either action or adventure films?": {
+    "movielens#sep#directors": [
+      "directorid",
+      "avg_revenue"
+    ],
+    "movielens#sep#movies2directors": [
+      "directorid",
+      "genre"
+    ]
+  },
+  "How many American comedies are there?": {
+    "movielens#sep#movies2directors": [
+      "movieid",
+      "genre"
+    ],
+    "movielens#sep#movies": [
+      "movieid",
+      "country"
+    ]
+  },
+  "What is the disparate number of the comedy films that got the 1 rating?": {
+    "movielens#sep#movies2directors": [
+      "movieid",
+      "genre"
+    ],
+    "movielens#sep#u2base": [
+      "movieid",
+      "rating"
+    ]
+  },
+  "Among the customers who have ordered the product \"Telescoping Adjustable Floor Lamp\", how many of them are consumers?": {
+    "superstore#sep#central_superstore": [
+      "Customer ID",
+      "Product ID"
+    ],
+    "superstore#sep#people": [
+      "Customer Name",
+      "Customer ID",
+      "Segment"
+    ],
+    "superstore#sep#product": [
+      "Product ID",
+      "Product Name"
+    ]
+  },
+  "How many quantities of Advantus plastic paper clips were ordered overall?": {
+    "superstore#sep#central_superstore": [
+      "Quantity",
+      "Product ID"
+    ],
+    "superstore#sep#product": [
+      "Product ID",
+      "Product Name"
+    ]
+  },
+  "How many customers in Chicago ordered at least 10 Cardinal EasyOpen D-Ring Binders in a single order?": {
+    "superstore#sep#west_superstore": [
+      "Customer ID",
+      "Product ID",
+      "Quantity"
+    ],
+    "superstore#sep#people": [
+      "Customer ID",
+      "City"
+    ],
+    "superstore#sep#product": [
+      "Product ID",
+      "Product Name"
+    ]
+  },
+  "What is the total sales of 'Avery Hi-Liter EverBold Pen Style Fluorescent Highlighters, 4/Pack' in the Central region?": {
+    "superstore#sep#central_superstore": [
+      "Sales",
+      "Product ID"
+    ],
+    "superstore#sep#product": [
+      "Product ID",
+      "Product Name",
+      "Region"
+    ]
+  },
+  "How many of the \"Hon Pagoda Stacking Chairs\" have been sold in total in the west superstore?": {
+    "superstore#sep#west_superstore": [
+      "Quantity",
+      "Product ID"
+    ],
+    "superstore#sep#product": [
+      "Product ID",
+      "Product Name"
+    ]
+  },
+  "How many furniture products were ordered at central superstore?": {
+    "superstore#sep#central_superstore": [
+      "Product ID"
+    ],
+    "superstore#sep#product": [
+      "Product ID",
+      "Category"
+    ]
+  },
+  "How many negative comments are there in all the apps with 100,000,000+ installs?": {
+    "app_store#sep#playstore": [
+      "App",
+      "Installs"
+    ],
+    "app_store#sep#user_reviews": [
+      "App",
+      "Sentiment"
+    ]
+  },
+  "What is the number of neutral comments from all the weather apps?": {
+    "app_store#sep#playstore": [
+      "App",
+      "Genres"
+    ],
+    "app_store#sep#user_reviews": [
+      "App",
+      "Sentiment"
+    ]
+  },
+  "How many matches played in the 2019 season of Scottish Championship league were ended with an equal result of 2-2?": {
+    "european_football_1#sep#divisions": [
+      "division",
+      "name"
+    ],
+    "european_football_1#sep#matchs": [
+      "Div",
+      "season",
+      "FTAG",
+      "FTHG"
+    ]
+  },
+  "How many matches were played in the Scottish Premiership division from 2006 to 2008?": {
+    "european_football_1#sep#divisions": [
+      "division",
+      "name"
+    ],
+    "european_football_1#sep#matchs": [
+      "Div",
+      "season"
+    ]
+  },
+  "How many Away Victories happened on 2016/3/27 in the LaLiga 2 division?": {
+    "european_football_1#sep#divisions": [
+      "division",
+      "name"
+    ],
+    "european_football_1#sep#matchs": [
+      "FTR",
+      "Div",
+      "Date"
+    ]
+  },
+  "How many Eredivisie teams have played in 2008?": {
+    "european_football_1#sep#divisions": [
+      "division",
+      "name"
+    ],
+    "european_football_1#sep#matchs": [
+      "HomeTeam",
+      "Div",
+      "season"
+    ]
+  },
+  "What's the home win ratio of the Bundesliga division in 2021?": {
+    "european_football_1#sep#divisions": [
+      "division",
+      "name"
+    ],
+    "european_football_1#sep#matchs": [
+      "FTR",
+      "Div",
+      "season"
+    ]
+  },
+  "How many home victories does the Bundesliga division have in more or less than the Premier League division in the 2021 season?": {
+    "european_football_1#sep#divisions": [
+      "name",
+      "division"
+    ],
+    "european_football_1#sep#matchs": [
+      "Div",
+      "season",
+      "FTR"
+    ]
+  },
+  "How many final-time home-team goals were there in total in all the matches of the Bundesliga division in the 2021 season?": {
+    "european_football_1#sep#divisions": [
+      "division",
+      "name"
+    ],
+    "european_football_1#sep#matchs": [
+      "FTHG",
+      "Div",
+      "season"
+    ]
+  },
+  "Among the players from the ABA league, how many of them have the center position?": {
+    "professional_basketball#sep#players_teams": [
+      "playerID",
+      "lgID"
+    ],
+    "professional_basketball#sep#players": [
+      "playerID",
+      "pos"
+    ]
+  },
+  "What is the average weight of the players who have won the award of Rookie of the year?": {
+    "professional_basketball#sep#awards_players": [
+      "playerID",
+      "award"
+    ],
+    "professional_basketball#sep#players": [
+      "weight",
+      "playerID"
+    ]
+  },
+  "How many scenes are there in King John?": {
+    "shakespeare#sep#chapters": [
+      "Scene",
+      "work_id"
+    ],
+    "shakespeare#sep#works": [
+      "id",
+      "Title"
+    ]
+  },
+  "How many chapters does the character Demetrius show in the story?": {
+    "shakespeare#sep#characters": [
+      "id",
+      "CharName"
+    ],
+    "shakespeare#sep#paragraphs": [
+      "chapter_id",
+      "character_id"
+    ]
+  },
+  "How many chapters are there in \"Midsummer Night's Dream\"?": {
+    "shakespeare#sep#chapters": [
+      "id",
+      "work_id"
+    ],
+    "shakespeare#sep#works": [
+      "id",
+      "Title"
+    ]
+  },
+  "How many chapters have the name Gratiano as a character for \"friend to Antonio and Bassiano\"?": {
+    "shakespeare#sep#characters": [
+      "id",
+      "CharName",
+      "Description"
+    ],
+    "shakespeare#sep#paragraphs": [
+      "character_id",
+      "chapter_id"
+    ]
+  },
+  "How many acts can be found in the comedy \"Two Gentlemen of Verona\"?": {
+    "shakespeare#sep#works": [
+      "id",
+      "GenreType",
+      "Title"
+    ],
+    "shakespeare#sep#chapters": [
+      "ACT",
+      "work_id"
+    ]
+  },
+  "In Shakespeare's works between 1600 to 1610, how many of these have a character as a \"Third Servingman\"?": {
+    "shakespeare#sep#characters": [
+      "id",
+      "CharName"
+    ],
+    "shakespeare#sep#chapters": [
+      "id",
+      "work_id"
+    ],
+    "shakespeare#sep#works": [
+      "id",
+      "DATE"
+    ],
+    "shakespeare#sep#paragraphs": [
+      "chapter_id",
+      "character_id"
+    ]
+  },
+  "Among the cars over 3000lbs, how many of them cost less than $30000?": {
+    "cars#sep#price": [
+      "ID",
+      "price"
+    ],
+    "cars#sep#data": [
+      "car_name",
+      "ID",
+      "weight"
+    ]
+  },
+  "Among the car models introduced in the market in 1970, how many of them have the USA as their origin country?": {
+    "cars#sep#country": [
+      "origin",
+      "country"
+    ],
+    "cars#sep#production": [
+      "country",
+      "model_year"
+    ]
+  },
+  "Among the cars with an acceleration of over 10 miles per squared hour, how many of them cost more than $20000 and less than $30000?": {
+    "cars#sep#price": [
+      "ID",
+      "price"
+    ],
+    "cars#sep#data": [
+      "ID",
+      "acceleration"
+    ]
+  },
+  "What is the maximum acceleration of a car with price over $40000?": {
+    "cars#sep#price": [
+      "ID",
+      "price"
+    ],
+    "cars#sep#data": [
+      "acceleration",
+      "ID"
+    ]
+  },
+  "Calculate the swept volume of the $34538.97449 car.": {
+    "cars#sep#price": [
+      "ID",
+      "price"
+    ],
+    "cars#sep#data": [
+      "displacement",
+      "cylinders",
+      "ID"
+    ]
+  },
+  "How many cars were released in the USA in 1981?": {
+    "cars#sep#country": [
+      "origin",
+      "country"
+    ],
+    "cars#sep#production": [
+      "country",
+      "model_year"
+    ]
+  },
+  "Among the cars with an engine displacement of no less than 400 cubic millimeter, how many cars cost at least 30,000?": {
+    "cars#sep#price": [
+      "ID",
+      "price"
+    ],
+    "cars#sep#data": [
+      "ID",
+      "displacement"
+    ]
+  },
+  "How many American cars have an acceleration time of less than 12 seconds?": {
+    "cars#sep#country": [
+      "origin",
+      "country"
+    ],
+    "cars#sep#production": [
+      "ID",
+      "country"
+    ],
+    "cars#sep#data": [
+      "ID",
+      "acceleration"
+    ]
+  },
+  "How many cars with horsepower greater than 200 were produced in 1975?": {
+    "cars#sep#production": [
+      "ID",
+      "model_year"
+    ],
+    "cars#sep#data": [
+      "ID",
+      "horsepower"
+    ]
+  },
+  "What is the total price including optional support received by the teacher who posted the essay titled \"Recording Rockin' Readers\"?": {
+    "donor#sep#projects": [
+      "total_price_including_optional_support",
+      "projectid"
+    ],
+    "donor#sep#essays": [
+      "projectid",
+      "title"
+    ]
+  },
+  "What is the total donated amount for projects created by a teacher working in a school in Brooklyn?": {
+    "donor#sep#projects": [
+      "projectid",
+      "school_city"
+    ],
+    "donor#sep#donations": [
+      "donation_total",
+      "projectid"
+    ]
+  },
+  "How many action games are there in total?": {
+    "video_games#sep#genre": [
+      "id",
+      "genre_name"
+    ],
+    "video_games#sep#game": [
+      "id",
+      "genre_id"
+    ]
+  },
+  "Among the games published by 10TACLE Studios, how many of them are puzzles?": {
+    "video_games#sep#genre": [
+      "id",
+      "genre_name"
+    ],
+    "video_games#sep#publisher": [
+      "id",
+      "publisher_name"
+    ],
+    "video_games#sep#game_publisher": [
+      "game_id",
+      "publisher_id"
+    ],
+    "video_games#sep#game": [
+      "id",
+      "genre_id"
+    ]
+  },
+  "How many games were sold on the DS platform on average in the 4 different regions?": {
+    "video_games#sep#platform": [
+      "id",
+      "platform_name"
+    ],
+    "video_games#sep#region_sales": [
+      "num_sales",
+      "game_platform_id"
+    ],
+    "video_games#sep#game_platform": [
+      "id",
+      "platform_id"
+    ]
+  },
+  "How many games in the database belong to the genre of sports?": {
+    "video_games#sep#genre": [
+      "id",
+      "genre_name"
+    ],
+    "video_games#sep#game": [
+      "id",
+      "genre_id"
+    ]
+  },
+  "Give the number of games which were published by Ascaron Entertainment GmbH.": {
+    "video_games#sep#publisher": [
+      "id",
+      "publisher_name"
+    ],
+    "video_games#sep#game_publisher": [
+      "game_id",
+      "publisher_id"
+    ]
+  },
+  "How many games did Electronic Arts publish?": {
+    "video_games#sep#publisher": [
+      "id",
+      "publisher_name"
+    ],
+    "video_games#sep#game_publisher": [
+      "game_id",
+      "publisher_id"
+    ]
+  },
+  "How many publishers in Japan released a game on X360 in 2011?": {
+    "video_games#sep#platform": [
+      "id",
+      "platform_name"
+    ],
+    "video_games#sep#region": [
+      "id",
+      "region_name"
+    ],
+    "video_games#sep#region_sales": [
+      "region_id",
+      "game_platform_id"
+    ],
+    "video_games#sep#game_platform": [
+      "id",
+      "game_publisher_id",
+      "platform_id",
+      "release_year"
+    ]
+  },
+  "How many role-playing games are there?": {
+    "video_games#sep#genre": [
+      "id",
+      "genre_name"
+    ],
+    "video_games#sep#game": [
+      "id",
+      "genre_id"
+    ]
+  },
+  "How many games are puzzle genre?": {
+    "video_games#sep#genre": [
+      "id",
+      "genre_name"
+    ],
+    "video_games#sep#game": [
+      "id",
+      "genre_id"
+    ]
+  },
+  "How many games were published by Acclaim Entertainment?": {
+    "video_games#sep#publisher": [
+      "id",
+      "publisher_name"
+    ],
+    "video_games#sep#game_publisher": [
+      "game_id",
+      "publisher_id"
+    ]
+  },
+  "Provide the number of games sold in North America on the PS4 platform.": {
+    "video_games#sep#platform": [
+      "id",
+      "platform_name"
+    ],
+    "video_games#sep#region": [
+      "id",
+      "region_name"
+    ],
+    "video_games#sep#region_sales": [
+      "num_sales",
+      "region_id",
+      "game_platform_id"
+    ],
+    "video_games#sep#game_platform": [
+      "id",
+      "platform_id"
+    ]
+  },
+  "How many games can be played on the Wii platform?": {
+    "video_games#sep#platform": [
+      "id",
+      "platform_name"
+    ],
+    "video_games#sep#game_platform": [
+      "id",
+      "platform_id"
+    ]
+  },
+  "How many different publishers have published a game that starts with \"Marvel\"?": {
+    "video_games#sep#game_publisher": [
+      "publisher_id",
+      "game_id"
+    ],
+    "video_games#sep#game": [
+      "id",
+      "game_name"
+    ]
+  },
+  "How many publishers published the Minecraft game?": {
+    "video_games#sep#game_publisher": [
+      "publisher_id",
+      "game_id"
+    ],
+    "video_games#sep#game": [
+      "id",
+      "game_name"
+    ]
+  },
+  "What is the number of games sold in Europe for game platform ID 26?": {
+    "video_games#sep#region": [
+      "id",
+      "region_name"
+    ],
+    "video_games#sep#region_sales": [
+      "num_sales",
+      "region_id",
+      "game_platform_id"
+    ]
+  },
+  "How many games are not of the genres 'Role-Playing', 'Shooter' and 'Simulation'?": {
+    "video_games#sep#genre": [
+      "id",
+      "genre_name"
+    ],
+    "video_games#sep#game": [
+      "id",
+      "genre_id"
+    ]
+  },
+  "How many games were sold on PS3 platform in Japan?": {
+    "video_games#sep#platform": [
+      "id",
+      "platform_name"
+    ],
+    "video_games#sep#region": [
+      "id",
+      "region_name"
+    ],
+    "video_games#sep#region_sales": [
+      "num_sales",
+      "region_id",
+      "game_platform_id"
+    ],
+    "video_games#sep#game_platform": [
+      "id",
+      "platform_id"
+    ]
+  },
+  "In 2010, how many PS3 games were released?": {
+    "video_games#sep#platform": [
+      "id",
+      "platform_name"
+    ],
+    "video_games#sep#game_publisher": [
+      "id",
+      "game_id"
+    ],
+    "video_games#sep#game_platform": [
+      "platform_id",
+      "game_publisher_id",
+      "release_year"
+    ]
+  },
+  "How many shooter games are there?": {
+    "video_games#sep#genre": [
+      "id",
+      "genre_name"
+    ],
+    "video_games#sep#game": [
+      "id",
+      "genre_id"
+    ]
+  },
+  "How many game publisher IDs have published games on the X360 platform?": {
+    "video_games#sep#platform": [
+      "id",
+      "platform_name"
+    ],
+    "video_games#sep#game_platform": [
+      "game_publisher_id",
+      "platform_id"
+    ]
+  },
+  "Calculate the total number of IDs for the game published by Capcom and Sony Computer Entertainment.": {
+    "video_games#sep#publisher": [
+      "id",
+      "publisher_name"
+    ],
+    "video_games#sep#game_publisher": [
+      "game_id",
+      "publisher_id"
+    ]
+  },
+  "Calculate the number of games in the fighting genre.": {
+    "video_games#sep#genre": [
+      "id",
+      "genre_name"
+    ],
+    "video_games#sep#game": [
+      "id",
+      "genre_id"
+    ]
+  },
+  "Calculate the total sales made by the games released in 2000.": {
+    "video_games#sep#region_sales": [
+      "num_sales",
+      "game_platform_id"
+    ],
+    "video_games#sep#game_platform": [
+      "id",
+      "release_year"
+    ]
+  },
+  "What is the total number of adventure games released in 2005?": {
+    "video_games#sep#genre": [
+      "id",
+      "genre_name"
+    ],
+    "video_games#sep#game_publisher": [
+      "id",
+      "game_id"
+    ],
+    "video_games#sep#game": [
+      "id",
+      "genre_id"
+    ],
+    "video_games#sep#game_platform": [
+      "game_publisher_id",
+      "release_year",
+      "id"
+    ]
+  },
+  "How many games available on PSP were released in 2004?": {
+    "video_games#sep#platform": [
+      "id",
+      "platform_name"
+    ],
+    "video_games#sep#game_publisher": [
+      "id",
+      "game_id"
+    ],
+    "video_games#sep#game_platform": [
+      "platform_id",
+      "game_publisher_id",
+      "release_year"
+    ]
+  },
+  "How many papers were written by authors who cooperated with University of Hong Kong?": {
+    "authors#sep#paperauthor": [
+      "PaperId",
+      "AuthorId"
+    ],
+    "authors#sep#author": [
+      "Id",
+      "Affiliation"
+    ]
+  },
+  "In total, how many Hispanic male students graduated from Amridge University?": {
+    "college_completion#sep#institution_details": [
+      "unitid",
+      "chronname"
+    ],
+    "college_completion#sep#institution_grads": [
+      "grad_cohort",
+      "unitid",
+      "gender",
+      "race"
+    ]
+  },
+  "How many more \"buffets\" than \"gyms\" in Yelp business?": {
+    "public_review_platform#sep#business_categories": [
+      "category_id"
+    ],
+    "public_review_platform#sep#categories": [
+      "category_name",
+      "category_id"
+    ]
+  },
+  "How many Yelp_Businesses do not provide alcohol?": {
+    "public_review_platform#sep#attributes": [
+      "attribute_id",
+      "attribute_name"
+    ],
+    "public_review_platform#sep#business_attributes": [
+      "attribute_id",
+      "attribute_value"
+    ]
+  },
+  "How many Yelp_Business close after 8PM on Mondays?": {
+    "public_review_platform#sep#days": [
+      "day_id",
+      "day_of_week"
+    ],
+    "public_review_platform#sep#business_hours": [
+      "business_id",
+      "day_id",
+      "closing_time"
+    ]
+  },
+  "How many businesses have a romantic ambiance?": {
+    "public_review_platform#sep#attributes": [
+      "attribute_id",
+      "attribute_name"
+    ],
+    "public_review_platform#sep#business_attributes": [
+      "business_id",
+      "attribute_id",
+      "attribute_value"
+    ]
+  },
+  "How many businesses accept insurance?": {
+    "public_review_platform#sep#business_attributes": [
+      "business_id",
+      "attribute_id",
+      "attribute_value"
+    ],
+    "public_review_platform#sep#attributes": [
+      "attribute_id",
+      "attribute_name"
+    ]
+  },
+  "What is the percentage for the Yelp businesses in \"Pets\" category of all businesses?": {
+    "public_review_platform#sep#business_categories": [
+      "category_id"
+    ],
+    "public_review_platform#sep#categories": [
+      "category_id",
+      "category_name"
+    ]
+  },
+  "How many times is the number of \"Women's Clothing\" Yelp businesses to \"Men's Clothing\"?": {
+    "public_review_platform#sep#business_categories": [
+      "category_id"
+    ],
+    "public_review_platform#sep#categories": [
+      "category_id",
+      "category_name"
+    ]
+  },
+  "Calculate the percentage of business with attribute name of \"Accepts Credit Cards\".": {
+    "public_review_platform#sep#attributes": [
+      "attribute_id",
+      "attribute_name"
+    ],
+    "public_review_platform#sep#business_attributes": [
+      "attribute_id"
+    ]
+  },
+  "Compare the number of business between the category of \"Men's Clothing\" and \"Women's Clothing\".": {
+    "public_review_platform#sep#business_categories": [
+      "category_id"
+    ],
+    "public_review_platform#sep#categories": [
+      "category_name",
+      "category_id"
+    ]
+  },
+  "What is the ratio between business in shopping category and business in pets category?": {
+    "public_review_platform#sep#business_categories": [
+      "category_id"
+    ],
+    "public_review_platform#sep#categories": [
+      "category_id",
+      "category_name"
+    ]
+  },
+  "How many businesses are registered in the database under 'Banks & Credit Unions' category?": {
+    "public_review_platform#sep#business_categories": [
+      "business_id",
+      "category_id"
+    ],
+    "public_review_platform#sep#categories": [
+      "category_id",
+      "category_name"
+    ]
+  },
+  "How many businesses that are registered in the database can be attributed to 'Good for Kids'?": {
+    "public_review_platform#sep#attributes": [
+      "attribute_id",
+      "attribute_name"
+    ],
+    "public_review_platform#sep#business_attributes": [
+      "business_id",
+      "attribute_id",
+      "attribute_value"
+    ]
+  },
+  "Sum up the number of business with \"ambience_romantic\" attribute.": {
+    "public_review_platform#sep#attributes": [
+      "attribute_id",
+      "attribute_name"
+    ],
+    "public_review_platform#sep#business_attributes": [
+      "business_id",
+      "attribute_id",
+      "attribute_value"
+    ]
+  },
+  "In how many businesses with the ambience_trendy attribute?": {
+    "public_review_platform#sep#attributes": [
+      "attribute_id",
+      "attribute_name"
+    ],
+    "public_review_platform#sep#business_attributes": [
+      "attribute_id",
+      "business_id",
+      "attribute_value"
+    ]
+  },
+  "What is the total number of word cited under that class labelled 'AI'?": {
+    "citeseer#sep#content": [
+      "word_cited_id",
+      "paper_id"
+    ],
+    "citeseer#sep#paper": [
+      "paper_id",
+      "class_label"
+    ]
+  },
+  "How many papers were cited by schmidt99advanced cited word3555?": {
+    "citeseer#sep#cites": [
+      "cited_paper_id",
+      "citing_paper_id"
+    ],
+    "citeseer#sep#content": [
+      "paper_id",
+      "word_cited_id"
+    ]
+  },
+  "In the papers classified as ML, how many cited butz01algorithmic?": {
+    "citeseer#sep#cites": [
+      "citing_paper_id",
+      "cited_paper_id"
+    ],
+    "citeseer#sep#paper": [
+      "paper_id",
+      "class_label"
+    ]
+  },
+  "How many keywords does the episode that was aired on 2008/10/19 have?": {
+    "simpson_episodes#sep#keyword": [
+      "keyword",
+      "episode_id"
+    ],
+    "simpson_episodes#sep#episode": [
+      "episode_id",
+      "air_date"
+    ]
+  },
+  "Among the students from the navy department, how many of them have payment due?": {
+    "student_loan#sep#no_payment_due": [
+      "name",
+      "bool"
+    ],
+    "student_loan#sep#enlist": [
+      "name",
+      "organ"
+    ]
+  },
+  "Count the number of students from UCSD enlisted in the peace corps.": {
+    "student_loan#sep#enrolled": [
+      "name",
+      "school"
+    ],
+    "student_loan#sep#enlist": [
+      "name",
+      "organ"
+    ]
+  },
+  "How many SMC's students that absent for 7 months?": {
+    "student_loan#sep#longest_absense_from_school": [
+      "name",
+      "month"
+    ],
+    "student_loan#sep#enrolled": [
+      "name",
+      "school"
+    ]
+  },
+  "Calculate the ratio between unemployed students and disabled students.": {
+    "student_loan#sep#disabled": [
+      "name"
+    ],
+    "student_loan#sep#unemployed": [
+      "name"
+    ]
+  },
+  "How many students are enlisted in the Peace Corps organization are enrolled in UCSD school?": {
+    "student_loan#sep#enrolled": [
+      "name",
+      "school"
+    ],
+    "student_loan#sep#enlist": [
+      "name",
+      "organ"
+    ]
+  },
+  "How many students is disabled and unemployed at the same time?": {
+    "student_loan#sep#disabled": [
+      "name"
+    ],
+    "student_loan#sep#unemployed": [
+      "name"
+    ]
+  },
+  "How many disabled students are male?": {
+    "student_loan#sep#male": [
+      "name"
+    ],
+    "student_loan#sep#disabled": [
+      "name"
+    ]
+  },
+  "Among students with 1 month of absenses, how many of them are enlisted in the air force department?": {
+    "student_loan#sep#longest_absense_from_school": [
+      "name",
+      "month"
+    ],
+    "student_loan#sep#enlist": [
+      "name",
+      "organ"
+    ]
+  },
+  "How many of the unemployed students are disabled?": {
+    "student_loan#sep#disabled": [
+      "name"
+    ],
+    "student_loan#sep#unemployed": [
+      "name"
+    ]
+  },
+  "How many users believed that their productivity is ever affected by a mental health issue overall?": {
+    "mental_health_survey#sep#question": [
+      "questionid"
+    ],
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "QuestionID",
+      "AnswerText"
+    ]
+  },
+  "How many users participated in the mental health survey for 2014?": {
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "SurveyID"
+    ],
+    "mental_health_survey#sep#survey": [
+      "SurveyID",
+      "Description"
+    ]
+  },
+  "How many users lived in Canada according to 2018's survey?": {
+    "mental_health_survey#sep#question": [
+      "questionid",
+      "questiontext"
+    ],
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "QuestionID",
+      "SurveyID",
+      "AnswerText"
+    ]
+  },
+  "According to 2016's survey, what is the number of users with a mental health disorder in the past?": {
+    "mental_health_survey#sep#question": [
+      "questionid",
+      "questiontext"
+    ],
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "QuestionID",
+      "SurveyID",
+      "AnswerText"
+    ]
+  },
+  "How many users answered \"Yes\" to the question \"Have you had a mental health disorder in the past?\" in 3 consecutive years starting from 2016?": {
+    "mental_health_survey#sep#question": [
+      "questionid",
+      "questiontext"
+    ],
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "QuestionID",
+      "SurveyID",
+      "AnswerText"
+    ]
+  },
+  "What is the rate of increase of users with a current mental disorder from 2019's survey to 2016's survey?": {
+    "mental_health_survey#sep#question": [
+      "questionid",
+      "questiontext"
+    ],
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "QuestionID",
+      "SurveyID",
+      "AnswerText"
+    ]
+  },
+  "Tell the number of surveys that contained the question “What country do you work in?”.": {
+    "mental_health_survey#sep#question": [
+      "questionid",
+      "questiontext"
+    ],
+    "mental_health_survey#sep#answer": [
+      "QuestionID",
+      "SurveyID"
+    ],
+    "mental_health_survey#sep#survey": [
+      "SurveyID"
+    ]
+  },
+  "Provide the number of users who took part in the \"mental health survey for 2016\".": {
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "SurveyID"
+    ],
+    "mental_health_survey#sep#survey": [
+      "SurveyID",
+      "Description"
+    ]
+  },
+  "How many different answers did the question \"Describe the conversation you had with your previous employer about your mental health, including their reactions and actions taken to address your mental health issue/questions.\" get?": {
+    "mental_health_survey#sep#question": [
+      "questionid",
+      "questiontext"
+    ],
+    "mental_health_survey#sep#answer": [
+      "AnswerText",
+      "QuestionID"
+    ]
+  },
+  "For the question “What US state or territory do you work in?”, how many people gave \"Kansas\" as the answer?": {
+    "mental_health_survey#sep#question": [
+      "questionid",
+      "questiontext"
+    ],
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "QuestionID",
+      "AnswerText"
+    ]
+  },
+  "How many people wrote comments for the question \"Any additional notes or comments.\"?": {
+    "mental_health_survey#sep#question": [
+      "questionid",
+      "questiontext"
+    ],
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "QuestionID",
+      "AnswerText"
+    ]
+  },
+  "For all the users who have been asked \"Have you ever been diagnosed with a mental health disorder?\", how many of them said \"Yes\"?": {
+    "mental_health_survey#sep#question": [
+      "questionid",
+      "questiontext"
+    ],
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "QuestionID",
+      "AnswerText"
+    ]
+  },
+  "Give the number of users who took the \"mental health survey for 2018\".": {
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "SurveyID"
+    ],
+    "mental_health_survey#sep#survey": [
+      "SurveyID",
+      "Description"
+    ]
+  },
+  "How many users answered the question \"Overall, how much importance does your employer place on physical health?\"?": {
+    "mental_health_survey#sep#question": [
+      "questionid",
+      "questiontext"
+    ],
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "QuestionID"
+    ]
+  },
+  "How many times more for the number of users who took the \"mental health survey for 2017\" than \"mental health survey for 2018\"?": {
+    "mental_health_survey#sep#answer": [
+      "UserID",
+      "SurveyID"
+    ],
+    "mental_health_survey#sep#survey": [
+      "SurveyID",
+      "Description"
+    ]
+  },
+  "How many respondents who participated in the survey in 2014 work remotely at least 50% of the time?": {
+    "mental_health_survey#sep#question": [
+      "questionid"
+    ],
+    "mental_health_survey#sep#answer": [
+      "AnswerText",
+      "QuestionID",
+      "SurveyID"
+    ]
+  },
+  "Among the movies directed by Wolfgang Reitherman, how many of them are Comedies?": {
+    "disney#sep#movies_total_gross": [
+      "movie_title",
+      "genre"
+    ],
+    "disney#sep#director": [
+      "name",
+      "director"
+    ]
+  },
+  "How many of Gary Trousdale's movies are adventure movies?": {
+    "disney#sep#movies_total_gross": [
+      "movie_title",
+      "genre"
+    ],
+    "disney#sep#director": [
+      "name",
+      "director"
+    ]
+  },
+  "Find the difference between the number of female senators and representatives born between 1930 to 1970.": {
+    "legislator#sep#historical": [
+      "bioguide_id",
+      "gender_bio",
+      "birthday_bio"
+    ],
+    "legislator#sep#historical-terms": [
+      "bioguide",
+      "type"
+    ]
+  },
+  "How many Olympic competitors are from Finland?": {
+    "olympics#sep#noc_region": [
+      "id",
+      "region_name"
+    ],
+    "olympics#sep#person_region": [
+      "person_id",
+      "region_id"
+    ]
+  },
+  "For how many times has London held the Olympic games?": {
+    "olympics#sep#city": [
+      "id",
+      "city_name"
+    ],
+    "olympics#sep#games_city": [
+      "games_id",
+      "city_id"
+    ]
+  },
+  "Tell the number of swimming related events.": {
+    "olympics#sep#event": [
+      "event_name",
+      "sport_id"
+    ],
+    "olympics#sep#sport": [
+      "id",
+      "sport_name"
+    ]
+  },
+  "How many athletes in the database are from Guatemala?": {
+    "olympics#sep#noc_region": [
+      "id",
+      "region_name"
+    ],
+    "olympics#sep#person_region": [
+      "person_id",
+      "region_id"
+    ]
+  },
+  "How many gold medals does Henk Jan Zwolle have?": {
+    "olympics#sep#competitor_event": [
+      "competitor_id",
+      "medal_id"
+    ],
+    "olympics#sep#games_competitor": [
+      "id",
+      "person_id"
+    ],
+    "olympics#sep#person": [
+      "id",
+      "full_name"
+    ],
+    "olympics#sep#medal": [
+      "id",
+      "medal_name"
+    ]
+  },
+  "How many athletes are from Australia?": {
+    "olympics#sep#noc_region": [
+      "id",
+      "region_name"
+    ],
+    "olympics#sep#person_region": [
+      "person_id",
+      "region_id"
+    ]
+  },
+  "How many males from Belgium have participated in an Olympic Games?": {
+    "olympics#sep#person": [
+      "id",
+      "gender"
+    ],
+    "olympics#sep#noc_region": [
+      "id",
+      "region_name"
+    ],
+    "olympics#sep#person_region": [
+      "person_id",
+      "region_id"
+    ]
+  },
+  "How many persons participated in the Sapporo Olympics?": {
+    "olympics#sep#city": [
+      "id",
+      "city_name"
+    ],
+    "olympics#sep#games_competitor": [
+      "person_id",
+      "games_id"
+    ],
+    "olympics#sep#games_city": [
+      "games_id",
+      "city_id"
+    ]
+  },
+  "How many persons in total have participated in 12 meter Mixed Sailing competitions?": {
+    "olympics#sep#competitor_event": [
+      "competitor_id",
+      "event_id"
+    ],
+    "olympics#sep#event": [
+      "id",
+      "sport_id",
+      "event_name"
+    ],
+    "olympics#sep#sport": [
+      "id"
+    ]
+  },
+  "How many different events are there of Modern Pentathlon?": {
+    "olympics#sep#event": [
+      "event_name",
+      "sport_id"
+    ],
+    "olympics#sep#sport": [
+      "id",
+      "sport_name"
+    ]
+  },
+  "How many gold medals were given to the winners in the Ice Hockey Men's Ice Hockey event?": {
+    "olympics#sep#competitor_event": [
+      "competitor_id",
+      "event_id",
+      "medal_id"
+    ],
+    "olympics#sep#event": [
+      "id",
+      "event_name"
+    ]
+  },
+  "How many Olympic games were held in London?": {
+    "olympics#sep#city": [
+      "id",
+      "city_name"
+    ],
+    "olympics#sep#games_city": [
+      "games_id",
+      "city_id"
+    ]
+  },
+  "How many 10-year old athletes participated in the Gymnastics Men's Parallel Bars, Teams event?": {
+    "olympics#sep#competitor_event": [
+      "competitor_id",
+      "event_id"
+    ],
+    "olympics#sep#games_competitor": [
+      "id",
+      "person_id",
+      "age"
+    ],
+    "olympics#sep#event": [
+      "id",
+      "event_name"
+    ]
+  },
+  "How many people have won the gold medal of the event \"Rowing Women's Coxed Eights\"?": {
+    "olympics#sep#competitor_event": [
+      "competitor_id",
+      "event_id",
+      "medal_id"
+    ],
+    "olympics#sep#event": [
+      "id",
+      "event_name"
+    ],
+    "olympics#sep#medal": [
+      "id",
+      "medal_name"
+    ]
+  },
+  "How many kinds of events belong to the sport of cycling?": {
+    "olympics#sep#event": [
+      "event_name",
+      "sport_id"
+    ],
+    "olympics#sep#sport": [
+      "id",
+      "sport_name"
+    ]
+  },
+  "How many kinds of events does athletics have?": {
+    "olympics#sep#event": [
+      "event_name",
+      "sport_id"
+    ],
+    "olympics#sep#sport": [
+      "id",
+      "sport_name"
+    ]
+  },
+  "From 1900 to 1992, how many games did London host?": {
+    "olympics#sep#city": [
+      "id",
+      "city_name"
+    ],
+    "olympics#sep#games": [
+      "id",
+      "games_year"
+    ],
+    "olympics#sep#games_city": [
+      "city_id",
+      "games_id"
+    ]
+  },
+  "How many Belgian men have competed in an Olympic Games?": {
+    "olympics#sep#person": [
+      "id",
+      "gender"
+    ],
+    "olympics#sep#noc_region": [
+      "id",
+      "region_name"
+    ],
+    "olympics#sep#person_region": [
+      "person_id",
+      "region_id"
+    ]
+  },
+  "How many athletes took part in the Olympic games held in Barcelona?": {
+    "olympics#sep#city": [
+      "id",
+      "city_name"
+    ],
+    "olympics#sep#games_competitor": [
+      "person_id",
+      "games_id"
+    ],
+    "olympics#sep#games_city": [
+      "games_id",
+      "city_id"
+    ]
+  },
+  "How many different football events are there?": {
+    "olympics#sep#event": [
+      "event_name",
+      "sport_id"
+    ],
+    "olympics#sep#sport": [
+      "id",
+      "sport_name"
+    ]
+  },
+  "In Barcelona, how many Olympic games were held?": {
+    "olympics#sep#city": [
+      "id",
+      "city_name"
+    ],
+    "olympics#sep#games_city": [
+      "games_id",
+      "city_id"
+    ]
+  },
+  "What is the total number of households in Arecibo county?": {
+    "address#sep#country": [
+      "zip_code",
+      "county"
+    ],
+    "address#sep#zip_data": [
+      "households",
+      "zip_code"
+    ]
+  },
+  "Please list the numbers of males in all the residential areas in Arecibo county.": {
+    "address#sep#country": [
+      "zip_code",
+      "county"
+    ],
+    "address#sep#zip_data": [
+      "male_population",
+      "zip_code"
+    ]
+  },
+  "Please list the Asian populations of all the residential areas with the bad alias \"URB San Joaquin\".": {
+    "address#sep#avoid": [
+      "zip_code",
+      "bad_alias"
+    ],
+    "address#sep#zip_data": [
+      "asian_population",
+      "zip_code"
+    ]
+  },
+  "Among the residential areas with the bad alias \"Internal Revenue Service\", how many of them are in the Eastern time zone?": {
+    "address#sep#avoid": [
+      "zip_code",
+      "bad_alias"
+    ],
+    "address#sep#zip_data": [
+      "zip_code",
+      "time_zone"
+    ]
+  },
+  "What is the highest gender ratio of the residential areas in Arecibo county?": {
+    "address#sep#country": [
+      "zip_code",
+      "county"
+    ],
+    "address#sep#zip_data": [
+      "male_population",
+      "female_population",
+      "zip_code"
+    ]
+  },
+  "How many counties are there in Alabama?": {
+    "address#sep#country": [
+      "county",
+      "state"
+    ],
+    "address#sep#state": [
+      "abbreviation",
+      "name"
+    ]
+  },
+  "How many males are there in New Haven County's residential areas?": {
+    "address#sep#country": [
+      "zip_code",
+      "county"
+    ],
+    "address#sep#zip_data": [
+      "male_population",
+      "zip_code"
+    ]
+  },
+  "Among the cities with area code 608, how many cities implement daylight savings?": {
+    "address#sep#area_code": [
+      "zip_code",
+      "area_code"
+    ],
+    "address#sep#zip_data": [
+      "zip_code",
+      "city",
+      "daylight_savings"
+    ]
+  },
+  "Provide the average elevation of the cities with alias Amherst.": {
+    "address#sep#zip_data": [
+      "elevation",
+      "zip_code"
+    ],
+    "address#sep#alias": [
+      "zip_code",
+      "alias"
+    ]
+  },
+  "What is the difference in the number of cities with P.O. box only and cities with Post Office among the cities with area code 787?": {
+    "address#sep#area_code": [
+      "zip_code",
+      "area_code"
+    ],
+    "address#sep#zip_data": [
+      "zip_code",
+      "type"
+    ]
+  },
+  "Among the daylight savings areas in the Midwest region, how many postal points are there in Illinois?": {
+    "address#sep#zip_data": [
+      "zip_code",
+      "state",
+      "daylight_savings",
+      "region"
+    ],
+    "address#sep#state": [
+      "abbreviation",
+      "name"
+    ]
+  },
+  "What was the population of Wilcox County in 2010?": {
+    "address#sep#country": [
+      "zip_code",
+      "county"
+    ],
+    "address#sep#zip_data": [
+      "zip_code",
+      "population_2010"
+    ]
+  },
+  "What is the average of the white population in the cities with area code 920?": {
+    "address#sep#area_code": [
+      "zip_code",
+      "area_code"
+    ],
+    "address#sep#zip_data": [
+      "zip_code",
+      "white_population"
+    ]
+  },
+  "How many postal points with unique post office types are there in Ohio?": {
+    "address#sep#zip_data": [
+      "zip_code",
+      "state",
+      "type"
+    ],
+    "address#sep#state": [
+      "abbreviation",
+      "name"
+    ]
+  },
+  "What is the percentage of 5 star ratings River City brand root beer get?": {
+    "beer_factory#sep#rootbeerreview": [
+      "StarRating",
+      "BrandID"
+    ],
+    "beer_factory#sep#rootbeerbrand": [
+      "BrandID",
+      "BrandName"
+    ]
+  },
+  "How many canned A&W were purchased in 2016?": {
+    "beer_factory#sep#rootbeer": [
+      "BrandID",
+      "ContainerType",
+      "PurchaseDate"
+    ],
+    "beer_factory#sep#rootbeerbrand": [
+      "BrandID",
+      "BrandName"
+    ]
+  },
+  "What is the amount difference between the bottles of root beer sold from Louisiana and Missouri?": {
+    "beer_factory#sep#rootbeer": [
+      "BrandID",
+      "ContainerType"
+    ],
+    "beer_factory#sep#rootbeerbrand": [
+      "BrandID",
+      "State"
+    ]
+  },
+  "How many times on page number 16 does the second word in the pair of words 1 and 109 appear?": {
+    "language_corpus#sep#pages_words": [
+      "occurrences",
+      "wid",
+      "pid"
+    ],
+    "language_corpus#sep#biwords": [
+      "w2nd",
+      "w1st"
+    ]
+  },
+  "State the total pages of the words that has repeated times of 2593.": {
+    "language_corpus#sep#langs_words": [
+      "lid",
+      "occurrences"
+    ],
+    "language_corpus#sep#langs": [
+      "pages",
+      "lid"
+    ]
+  },
+  "How many appearances does the word ID No. 2823 have in the Wikipedia page \"Astre\"?": {
+    "language_corpus#sep#pages_words": [
+      "occurrences",
+      "pid",
+      "wid"
+    ],
+    "language_corpus#sep#pages": [
+      "pid",
+      "title"
+    ]
+  },
+  "Among the biwords pairs with \"àbac\" as its first word, how many of them have an occurrence of over 10?": {
+    "language_corpus#sep#biwords": [
+      "w2nd",
+      "w1st",
+      "occurrences"
+    ],
+    "language_corpus#sep#words": [
+      "wid",
+      "word"
+    ]
+  },
+  "How many books are in English?": {
+    "books#sep#book_language": [
+      "language_id",
+      "language_name"
+    ],
+    "books#sep#book": [
+      "language_id"
+    ]
+  },
+  "What is the total price of all the books ordered by Lucas Wyldbore?": {
+    "books#sep#cust_order": [
+      "order_id",
+      "customer_id"
+    ],
+    "books#sep#order_line": [
+      "price",
+      "order_id"
+    ],
+    "books#sep#customer": [
+      "customer_id",
+      "first_name",
+      "last_name"
+    ]
+  },
+  "Among the books ordered by Lucas Wyldbore, what is the percentage of those books over $13?": {
+    "books#sep#cust_order": [
+      "order_id",
+      "customer_id"
+    ],
+    "books#sep#order_line": [
+      "price",
+      "order_id"
+    ],
+    "books#sep#customer": [
+      "customer_id",
+      "first_name",
+      "last_name"
+    ]
+  },
+  "How many orders has Cordy Dumbarton made?": {
+    "books#sep#cust_order": [
+      "customer_id"
+    ],
+    "books#sep#customer": [
+      "customer_id",
+      "first_name",
+      "last_name"
+    ]
+  },
+  "Give the number of Ukrainian addresses in the database.": {
+    "books#sep#country": [
+      "country_id",
+      "country_name"
+    ],
+    "books#sep#address": [
+      "country_id"
+    ]
+  },
+  "Calculate the percentage of the International shipping orders on 2022/11/10.": {
+    "books#sep#cust_order": [
+      "shipping_method_id",
+      "order_date"
+    ],
+    "books#sep#shipping_method": [
+      "method_name",
+      "method_id"
+    ]
+  },
+  "What is the average number of pages of David Coward's books?": {
+    "books#sep#book_author": [
+      "book_id",
+      "author_id"
+    ],
+    "books#sep#book": [
+      "num_pages",
+      "book_id"
+    ],
+    "books#sep#author": [
+      "author_id",
+      "author_name"
+    ]
+  },
+  "Among Daisey Lamball's orders, how many were shipped via International shipping?": {
+    "books#sep#cust_order": [
+      "customer_id",
+      "shipping_method_id"
+    ],
+    "books#sep#customer": [
+      "customer_id",
+      "first_name",
+      "last_name"
+    ],
+    "books#sep#shipping_method": [
+      "method_id",
+      "method_name"
+    ]
+  },
+  "How many orders did Antonia Poltun return?": {
+    "books#sep#cust_order": [
+      "order_id",
+      "customer_id"
+    ],
+    "books#sep#order_history": [
+      "status_id",
+      "order_id"
+    ],
+    "books#sep#customer": [
+      "customer_id",
+      "first_name",
+      "last_name"
+    ],
+    "books#sep#order_status": [
+      "status_id",
+      "status_value"
+    ]
+  },
+  "How many books did A.R. Braunmuller write?": {
+    "books#sep#book_author": [
+      "author_id"
+    ],
+    "books#sep#author": [
+      "author_id",
+      "author_name"
+    ]
+  },
+  "How many of the books authored by Al Gore have less than 400 pages?": {
+    "books#sep#book_author": [
+      "book_id",
+      "author_id"
+    ],
+    "books#sep#book": [
+      "book_id",
+      "num_pages"
+    ],
+    "books#sep#author": [
+      "author_id",
+      "author_name"
+    ]
+  },
+  "How many books were published in Japanese?": {
+    "books#sep#book_language": [
+      "book_id",
+      "language_id",
+      "language_name"
+    ],
+    "books#sep#book": [
+      "book_id",
+      "language_id"
+    ]
+  },
+  "How many customers are from Australia?": {
+    "books#sep#country": [
+      "country_id",
+      "country_name"
+    ],
+    "books#sep#customer_address": [
+      "address_id"
+    ],
+    "books#sep#address": [
+      "address_id",
+      "country_id"
+    ]
+  },
+  "How many addresses are from the Philippines?": {
+    "books#sep#country": [
+      "country_id",
+      "country_name"
+    ],
+    "books#sep#address": [
+      "country_id"
+    ]
+  },
+  "How many of the customer addresses are inactive?": {
+    "books#sep#address_status": [
+      "status_id",
+      "address_status"
+    ],
+    "books#sep#customer_address": [
+      "status_id"
+    ]
+  },
+  "How many orders did Marcelia Goering place in 2021 that uses the Priority Shipping method?": {
+    "books#sep#cust_order": [
+      "customer_id",
+      "order_date",
+      "shipping_method_id"
+    ],
+    "books#sep#customer": [
+      "customer_id",
+      "first_name",
+      "last_name"
+    ],
+    "books#sep#shipping_method": [
+      "method_id",
+      "method_name"
+    ]
+  },
+  "How many books have been published in Japanese?": {
+    "books#sep#book_language": [
+      "language_id",
+      "language_name"
+    ],
+    "books#sep#book": [
+      "language_id"
+    ]
+  },
+  "What is the average number of pages in the books written by Jennifer Crusie?": {
+    "books#sep#book_author": [
+      "book_id",
+      "author_id"
+    ],
+    "books#sep#book": [
+      "num_pages",
+      "book_id"
+    ],
+    "books#sep#author": [
+      "author_id",
+      "author_name"
+    ]
+  },
+  "What percentage of the orders placed by Kaleena were shipped by the international method?": {
+    "books#sep#cust_order": [
+      "customer_id",
+      "shipping_method_id"
+    ],
+    "books#sep#customer": [
+      "customer_id",
+      "first_name"
+    ],
+    "books#sep#shipping_method": [
+      "method_name",
+      "method_id"
+    ]
+  },
+  "Among all orders updated in 2022, identify the percentage that has been returned.": {
+    "books#sep#order_history": [
+      "status_id",
+      "status_date"
+    ],
+    "books#sep#order_status": [
+      "status_value",
+      "status_id"
+    ]
+  },
+  "Among all addresses provided by customers, identify the percentage that are not in use anymore.": {
+    "books#sep#address_status": [
+      "address_status",
+      "status_id"
+    ],
+    "books#sep#customer_address": [
+      "status_id"
+    ]
+  },
+  "What is the average number of book pages written by Zilpha Keatley Snyder?": {
+    "books#sep#book_author": [
+      "author_id",
+      "book_id"
+    ],
+    "books#sep#author": [
+      "author_id",
+      "author_name"
+    ],
+    "books#sep#book": [
+      "book_id",
+      "num_pages"
+    ]
+  },
+  "How many books were written by author A.J. Ayer?": {
+    "books#sep#book_author": [
+      "author_id"
+    ],
+    "books#sep#author": [
+      "author_id",
+      "author_name"
+    ]
+  },
+  "How many books were ordered by customer Kandy Adamec?": {
+    "books#sep#cust_order": [
+      "order_id",
+      "customer_id"
+    ],
+    "books#sep#order_line": [
+      "order_id"
+    ],
+    "books#sep#customer": [
+      "customer_id",
+      "first_name",
+      "last_name"
+    ]
+  },
+  "What is the percentage of books that cost greater than $10 and were ordered by customer Ruthanne Vatini?": {
+    "books#sep#cust_order": [
+      "order_id",
+      "customer_id"
+    ],
+    "books#sep#order_line": [
+      "price",
+      "order_id"
+    ],
+    "books#sep#customer": [
+      "customer_id",
+      "first_name",
+      "last_name"
+    ]
+  },
+  "What is the sum of the number of pages of the books ordered by Mick Sever?": {
+    "books#sep#book": [
+      "num_pages",
+      "book_id"
+    ],
+    "books#sep#order_line": [
+      "book_id",
+      "order_id"
+    ],
+    "books#sep#cust_order": [
+      "order_id",
+      "customer_id"
+    ],
+    "books#sep#customer": [
+      "customer_id",
+      "first_name",
+      "last_name"
+    ]
+  },
+  "Among the books purchased by less than 1 dollar, what is the difference between the number of books with less than 500 pages and books with greater than 500 pages?": {
+    "books#sep#book": [
+      "num_pages",
+      "book_id"
+    ],
+    "books#sep#order_line": [
+      "book_id",
+      "price"
+    ]
+  },
+  "How many inspections did All Style Buffet Restaurant have?": {
+    "food_inspection_2#sep#inspection": [
+      "inspection_id",
+      "license_no"
+    ],
+    "food_inspection_2#sep#establishment": [
+      "license_no",
+      "facility_type",
+      "dba_name"
+    ]
+  },
+  "How many inspections were done under the personnel category?": {
+    "food_inspection_2#sep#inspection_point": [
+      "point_id",
+      "category"
+    ],
+    "food_inspection_2#sep#violation": [
+      "inspection_id",
+      "point_id"
+    ]
+  },
+  "Calculate the total salary for employees who did inspection from ID 52270 to 52272.": {
+    "food_inspection_2#sep#inspection": [
+      "employee_id",
+      "inspection_id"
+    ],
+    "food_inspection_2#sep#employee": [
+      "salary",
+      "employee_id"
+    ]
+  },
+  "What was the price of 1 Bitcoin in 2016?": {
+    "coinmarketcap#sep#historical": [
+      "price",
+      "coin_id",
+      "date"
+    ],
+    "coinmarketcap#sep#coins": [
+      "id",
+      "name"
+    ]
+  },
+  "What was the average price of a Bitcoin in the year 2013?": {
+    "coinmarketcap#sep#historical": [
+      "price",
+      "coin_id",
+      "date"
+    ],
+    "coinmarketcap#sep#coins": [
+      "id",
+      "name"
+    ]
+  },
+  "Provide the number of orders that were handled by Michael Suyama.": {
+    "retail_world#sep#employees": [
+      "EmployeeID",
+      "FirstName",
+      "LastName"
+    ],
+    "retail_world#sep#orders": [
+      "OrderID",
+      "EmployeeID"
+    ]
+  },
+  "How many orders were made by the customers in Ireland.": {
+    "retail_world#sep#customers": [
+      "CustomerID",
+      "Country"
+    ],
+    "retail_world#sep#orders": [
+      "OrderID",
+      "CustomerID"
+    ]
+  },
+  "How many orders were handled by Michael Suyama. State the order ID.": {
+    "retail_world#sep#employees": [
+      "EmployeeID",
+      "FirstName",
+      "LastName"
+    ],
+    "retail_world#sep#orders": [
+      "OrderID",
+      "EmployeeID"
+    ]
+  },
+  "How many customers are in Brazil?": {
+    "retails#sep#nation": [
+      "n_nationkey",
+      "n_name"
+    ],
+    "retails#sep#customer": [
+      "c_custkey",
+      "c_nationkey"
+    ]
+  },
+  "How many countries are there in the region whose comment description is \"asymptotes sublate after the r.\"": {
+    "retails#sep#nation": [
+      "n_nationkey",
+      "n_regionkey"
+    ],
+    "retails#sep#region": [
+      "r_regionkey",
+      "r_comment"
+    ]
+  },
+  "How many customers are there in India?": {
+    "retails#sep#nation": [
+      "n_nationkey",
+      "n_name"
+    ],
+    "retails#sep#customer": [
+      "c_custkey",
+      "c_nationkey"
+    ]
+  },
+  "What is the total number of orders made by customers in United States?": {
+    "retails#sep#nation": [
+      "n_nationkey",
+      "n_name"
+    ],
+    "retails#sep#customer": [
+      "c_custkey",
+      "c_nationkey"
+    ],
+    "retails#sep#orders": [
+      "o_orderkey",
+      "o_custkey"
+    ]
+  },
+  "Among the customers from Brazil, how many customers are in automobile market segment?": {
+    "retails#sep#nation": [
+      "n_nationkey",
+      "n_name"
+    ],
+    "retails#sep#customer": [
+      "c_custkey",
+      "c_nationkey",
+      "c_mktsegment"
+    ]
+  },
+  "What is the total number of suppliers from Germany?": {
+    "retails#sep#nation": [
+      "n_nationkey",
+      "n_name"
+    ],
+    "retails#sep#supplier": [
+      "s_suppkey",
+      "s_nationkey"
+    ]
+  },
+  "How many European suppliers are there?": {
+    "retails#sep#nation": [
+      "n_nationkey",
+      "n_regionkey"
+    ],
+    "retails#sep#supplier": [
+      "s_nationkey"
+    ],
+    "retails#sep#region": [
+      "r_regionkey",
+      "r_name"
+    ]
+  },
+  "How many suppliers from Germany have left a comment with 'carefully regular packages'?": {
+    "retails#sep#nation": [
+      "n_nationkey",
+      "n_name"
+    ],
+    "retails#sep#supplier": [
+      "s_suppkey",
+      "s_nationkey",
+      "s_comment"
+    ]
+  },
+  "How many customers from the furniture segments come from Iraq?": {
+    "retails#sep#nation": [
+      "n_nationkey",
+      "n_name"
+    ],
+    "retails#sep#customer": [
+      "c_custkey",
+      "c_nationkey",
+      "c_mktsegment"
+    ]
+  },
+  "What is the lowest supply cost for the part \"hot spring dodger dim light\"?": {
+    "retails#sep#part": [
+      "p_partkey",
+      "p_name"
+    ],
+    "retails#sep#partsupp": [
+      "ps_supplycost",
+      "ps_partkey"
+    ]
+  },
+  "What is the total quantity available by all suppliers for the part \"hot spring dodger dim light\"?": {
+    "retails#sep#part": [
+      "p_partkey",
+      "p_name"
+    ],
+    "retails#sep#partsupp": [
+      "ps_availqty",
+      "ps_partkey"
+    ]
+  },
+  "How many suppliers for the part \"hot spring dodger dim light\" are in Vietnam?": {
+    "retails#sep#nation": [
+      "n_nationkey",
+      "n_name"
+    ],
+    "retails#sep#part": [
+      "p_partkey",
+      "p_name"
+    ],
+    "retails#sep#supplier": [
+      "s_suppkey",
+      "s_name",
+      "s_nationkey"
+    ],
+    "retails#sep#partsupp": [
+      "ps_partkey",
+      "ps_suppkey"
+    ]
+  },
+  "Among all the parts under the type \"promo brushed steel\", how many of them have a total available quantity from all suppliers of under 5000?": {
+    "retails#sep#part": [
+      "p_partkey",
+      "p_type"
+    ],
+    "retails#sep#supplier": [
+      "s_name",
+      "s_suppkey"
+    ],
+    "retails#sep#partsupp": [
+      "ps_partkey",
+      "ps_suppkey",
+      "ps_availqty"
+    ]
+  },
+  "The part \"hot spring dodger dim light\" is ordered in how many orders?": {
+    "retails#sep#part": [
+      "p_partkey",
+      "p_name"
+    ],
+    "retails#sep#lineitem": [
+      "l_partkey"
+    ]
+  },
+  "Among the suppliers for the parts ordered in order no.4, how many of them are in debt?": {
+    "retails#sep#supplier": [
+      "s_suppkey",
+      "s_acctbal"
+    ],
+    "retails#sep#lineitem": [
+      "l_linenumber",
+      "l_suppkey",
+      "l_orderkey"
+    ]
+  },
+  "How much higher in percentage is the highest supply cost of the part \"hot spring dodger dim light\" than the lowest supply cost?": {
+    "retails#sep#part": [
+      "p_partkey",
+      "p_name"
+    ],
+    "retails#sep#supplier": [
+      "s_suppkey"
+    ],
+    "retails#sep#partsupp": [
+      "ps_supplycost",
+      "ps_suppkey",
+      "ps_partkey"
+    ]
+  },
+  "How many of the workers who started working in 2009 are from the Production Department?": {
+    "works_cycles#sep#department": [
+      "DepartmentID",
+      "Name"
+    ],
+    "works_cycles#sep#employeedepartmenthistory": [
+      "BusinessEntityID",
+      "DepartmentID",
+      "StartDate"
+    ]
+  },
+  "What is the total number of employees that worked in the Finance department?": {
+    "works_cycles#sep#department": [
+      "DepartmentID",
+      "Name"
+    ],
+    "works_cycles#sep#employeedepartmenthistory": [
+      "DepartmentID",
+      "BusinessEntityID"
+    ]
+  },
+  "How many people work in the finance department?": {
+    "works_cycles#sep#department": [
+      "DepartmentID",
+      "Name"
+    ],
+    "works_cycles#sep#employeedepartmenthistory": [
+      "BusinessEntityID",
+      "DepartmentID"
+    ]
+  },
+  "How much do the works data saved in English and Arabic differ from one another?": {
+    "works_cycles#sep#productmodelproductdescriptionculture": [
+      "CultureID"
+    ],
+    "works_cycles#sep#culture": [
+      "Name",
+      "CultureID"
+    ]
+  },
+  "What is the number of the sub categories for bikes?": {
+    "works_cycles#sep#productcategory": [
+      "ProductCategoryID",
+      "Name"
+    ],
+    "works_cycles#sep#productsubcategory": [
+      "ProductCategoryID"
+    ]
+  },
+  "How many employees in the Information Service department work the evening shift?": {
+    "works_cycles#sep#department": [
+      "DepartmentID",
+      "Name"
+    ],
+    "works_cycles#sep#employeedepartmenthistory": [
+      "BusinessEntityID",
+      "DepartmentID",
+      "ShiftId"
+    ],
+    "works_cycles#sep#shift": [
+      "ShiftId",
+      "Name"
+    ]
+  },
+  "What is the difference in percentage between the product descriptions written in Arabic and Thai?": {
+    "works_cycles#sep#productmodelproductdescriptionculture": [
+      "CultureID"
+    ],
+    "works_cycles#sep#culture": [
+      "Name",
+      "CultureID"
+    ]
+  },
+  "How many pairs of object samples in image no.1 have the relation of \"parked on\"?": {
+    "image_and_language#sep#pred_classes": [
+      "PRED_CLASS",
+      "PRED_CLASS_ID"
+    ],
+    "image_and_language#sep#img_rel": [
+      "PRED_CLASS_ID",
+      "IMG_ID",
+      "OBJ1_SAMPLE_ID",
+      "OBJ2_SAMPLE_ID"
+    ]
+  },
+  "How many images have at least one pair of object samples with the relation \"parked on\"?": {
+    "image_and_language#sep#pred_classes": [
+      "PRED_CLASS",
+      "PRED_CLASS_ID"
+    ],
+    "image_and_language#sep#img_rel": [
+      "PRED_CLASS_ID",
+      "OBJ1_SAMPLE_ID",
+      "OBJ2_SAMPLE_ID"
+    ]
+  },
+  "How many white objects are there in image no.2347915?": {
+    "image_and_language#sep#att_classes": [
+      "ATT_CLASS",
+      "ATT_CLASS_ID"
+    ],
+    "image_and_language#sep#img_obj_att": [
+      "ATT_CLASS_ID",
+      "IMG_ID"
+    ]
+  },
+  "How many images have at least 5 \"black\" classes?": {
+    "image_and_language#sep#att_classes": [
+      "ATT_CLASS_ID",
+      "ATT_CLASS"
+    ],
+    "image_and_language#sep#img_obj_att": [
+      "IMG_ID",
+      "ATT_CLASS_ID"
+    ]
+  },
+  "How many prediction classes with \"has\" captions are there for image id 3050?": {
+    "image_and_language#sep#img_rel": [
+      "PRED_CLASS_ID",
+      "IMG_ID"
+    ],
+    "image_and_language#sep#pred_classes": [
+      "PRED_CLASS_ID",
+      "PRED_CLASS"
+    ]
+  },
+  "Among the objects that have multiple relations, how many images whose captions for the prediction class ids are \"on\"?": {
+    "image_and_language#sep#img_rel": [
+      "PRED_CLASS_ID",
+      "OBJ1_SAMPLE_ID",
+      "OBJ2_SAMPLE_ID"
+    ],
+    "image_and_language#sep#pred_classes": [
+      "PRED_CLASS_ID",
+      "PRED_CLASS"
+    ]
+  },
+  "How many images have objects with the attributes of polka dot?": {
+    "image_and_language#sep#att_classes": [
+      "ATT_CLASS_ID",
+      "ATT_CLASS"
+    ],
+    "image_and_language#sep#img_obj_att": [
+      "OBJ_SAMPLE_ID",
+      "ATT_CLASS_ID"
+    ]
+  },
+  "For those objects that have multiple relations, how many images have a prediction class of \"reading\"?": {
+    "image_and_language#sep#img_rel": [
+      "IMG_ID",
+      "PRED_CLASS_ID"
+    ],
+    "image_and_language#sep#pred_classes": [
+      "PRED_CLASS_ID",
+      "PRED_CLASS"
+    ]
+  },
+  "How many images have \"picture\" as their attribute class?": {
+    "image_and_language#sep#att_classes": [
+      "ATT_CLASS_ID",
+      "ATT_CLASS"
+    ],
+    "image_and_language#sep#img_obj_att": [
+      "IMG_ID",
+      "ATT_CLASS_ID"
+    ]
+  },
+  "How many 'has' predicate classes does image ID 107 have?": {
+    "image_and_language#sep#img_rel": [
+      "PRED_CLASS_ID",
+      "IMG_ID"
+    ],
+    "image_and_language#sep#pred_classes": [
+      "PRED_CLASS",
+      "PRED_CLASS_ID"
+    ]
+  },
+  "How many 'blue' attribute classes are there on image ID 2355735?": {
+    "image_and_language#sep#att_classes": [
+      "ATT_CLASS",
+      "ATT_CLASS_ID"
+    ],
+    "image_and_language#sep#img_obj_att": [
+      "ATT_CLASS_ID",
+      "IMG_ID"
+    ]
+  },
+  "How many universities are there in the United States of America?": {
+    "university#sep#university": [
+      "country_id"
+    ],
+    "university#sep#country": [
+      "id",
+      "country_name"
+    ]
+  },
+  "How many universities scored 0 in Awards between 2005 to 2015?": {
+    "university#sep#university_ranking_year": [
+      "ranking_criteria_id",
+      "year",
+      "score"
+    ],
+    "university#sep#ranking_criteria": [
+      "id",
+      "criteria_name"
+    ]
+  },
+  "How many times did the Yale University achieve a score of no less than 10 in the Quality of Education Rank?": {
+    "university#sep#university": [
+      "id",
+      "university_name"
+    ],
+    "university#sep#university_ranking_year": [
+      "id",
+      "ranking_criteria_id",
+      "university_id",
+      "score"
+    ],
+    "university#sep#ranking_criteria": [
+      "id",
+      "criteria_name"
+    ]
+  },
+  "Compute the average score of the university located in Brazil.": {
+    "university#sep#university": [
+      "id",
+      "country_id"
+    ],
+    "university#sep#country": [
+      "id",
+      "country_name"
+    ],
+    "university#sep#university_ranking_year": [
+      "score",
+      "university_id"
+    ]
+  },
+  "In Argentina, how many universities are there?": {
+    "university#sep#university": [
+      "country_id"
+    ],
+    "university#sep#country": [
+      "id",
+      "country_name"
+    ]
+  },
+  "How many criteria are associated with ranking system Center for World University Rankings?": {
+    "university#sep#ranking_system": [
+      "id",
+      "system_name"
+    ],
+    "university#sep#ranking_criteria": [
+      "criteria_name",
+      "ranking_system_id"
+    ]
+  },
+  "Among the universities in Australia, how many of them have more than 15000 students in 2011?": {
+    "university#sep#university": [
+      "id",
+      "country_id"
+    ],
+    "university#sep#country": [
+      "id",
+      "country_name"
+    ],
+    "university#sep#university_year": [
+      "university_id",
+      "year",
+      "num_students"
+    ]
+  },
+  "How many Turkish universities are there in the database?": {
+    "university#sep#university": [
+      "country_id"
+    ],
+    "university#sep#country": [
+      "id",
+      "country_name"
+    ]
+  },
+  "How many students were there in University of Michigan in 2011?": {
+    "university#sep#university": [
+      "id",
+      "university_name"
+    ],
+    "university#sep#university_year": [
+      "university_id",
+      "year"
+    ]
+  },
+  "Calculate the average number of criterias among \"Times Higher Education World University Ranking\",\"Shanghai Ranking\" and \"Center for World University Rankings\".": {
+    "university#sep#ranking_system": [
+      "system_name",
+      "id"
+    ],
+    "university#sep#ranking_criteria": [
+      "ranking_system_id"
+    ]
+  },
+  "What is the total number of ranking criteria under the ranking system called Shanghai Ranking?": {
+    "university#sep#ranking_system": [
+      "id",
+      "system_name"
+    ],
+    "university#sep#ranking_criteria": [
+      "ranking_system_id"
+    ]
+  },
+  "How many universities are located in Japan?": {
+    "university#sep#university": [
+      "country_id"
+    ],
+    "university#sep#country": [
+      "id",
+      "country_name"
+    ]
+  },
+  "How many universities scored 40 in teaching criteria?": {
+    "university#sep#university_ranking_year": [
+      "ranking_criteria_id",
+      "score"
+    ],
+    "university#sep#ranking_criteria": [
+      "id",
+      "criteria_name"
+    ]
+  },
+  "On how many days with the max temperature over 90 did the sale of item no.5 in store no.3 exceed 100?": {
+    "sales_in_weather#sep#relation": [
+      "store_nbr",
+      "station_nbr"
+    ],
+    "sales_in_weather#sep#sales_in_weather": [
+      "units",
+      "date",
+      "item_nbr",
+      "store_nbr"
+    ],
+    "sales_in_weather#sep#weather": [
+      "station_nbr",
+      "tmax"
+    ]
+  },
+  "How many stations were able to sell item 5 on January 2014?": {
+    "sales_in_weather#sep#relation": [
+      "station_nbr",
+      "store_nbr"
+    ],
+    "sales_in_weather#sep#sales_in_weather": [
+      "store_nbr",
+      "date",
+      "item_nbr"
+    ]
+  },
+  "What is the lowest minimum temperature recorded in store 16 on January 2012?": {
+    "sales_in_weather#sep#weather": [
+      "tmin",
+      "station_nbr",
+      "date"
+    ],
+    "sales_in_weather#sep#relation": [
+      "station_nbr",
+      "store_nbr"
+    ]
+  },
+  "How many units of item 7 have been sold by store 7 when the snow is less than 5 inches?": {
+    "sales_in_weather#sep#weather": [
+      "units",
+      "station_nbr",
+      "snowfall"
+    ],
+    "sales_in_weather#sep#sales_in_weather": [
+      "store_nbr",
+      "item_nbr"
+    ],
+    "sales_in_weather#sep#relation": [
+      "station_nbr",
+      "store_nbr"
+    ]
+  },
+  "How many items were sold by store 9 during a snowy day?": {
+    "sales_in_weather#sep#weather": [
+      "station_nbr",
+      "snowfall"
+    ],
+    "sales_in_weather#sep#sales_in_weather": [
+      "store_nbr",
+      "item_nbr"
+    ],
+    "sales_in_weather#sep#relation": [
+      "station_nbr",
+      "store_nbr"
+    ]
+  },
+  "How many organizations are established in countries where people speak Bosnian?": {
+    "mondial_geo#sep#organization": [
+      "Name",
+      "Country"
+    ],
+    "mondial_geo#sep#language": [
+      "Country",
+      "Name"
+    ]
+  },
+  "What is the highest infant mortality rate per thousand of the countries whose inflation is under 3?": {
+    "mondial_geo#sep#population": [
+      "Infant_Mortality",
+      "Country"
+    ],
+    "mondial_geo#sep#economy": [
+      "Country",
+      "Inflation"
+    ]
+  },
+  "Among the countries whose GDP is over 1000000, how many of them have a population groth rate of over 3%?": {
+    "mondial_geo#sep#population": [
+      "Country",
+      "Population_Growth"
+    ],
+    "mondial_geo#sep#economy": [
+      "Country",
+      "GDP"
+    ]
+  },
+  "How many mountains are there in the country with the greatest population?": {
+    "mondial_geo#sep#geo_mountain": [
+      "Mountain",
+      "Country"
+    ],
+    "mondial_geo#sep#country": [
+      "Code",
+      "Name",
+      "Population"
+    ]
+  },
+  "How many establishments with the tax code H24 have complaint inspections of 5 or more?": {
+    "food_inspection#sep#inspections": [
+      "business_id",
+      "type"
+    ],
+    "food_inspection#sep#businesses": [
+      "business_id",
+      "tax_code"
+    ]
+  },
+  "Among the employees working at the office in New York, how many of them have a good job performance?": {
+    "human_resources#sep#location": [
+      "locationID",
+      "state"
+    ],
+    "human_resources#sep#employee": [
+      "locationID",
+      "performance"
+    ]
+  },
+  "How many male employees work at the address 450 Peachtree Rd?": {
+    "human_resources#sep#location": [
+      "locationID",
+      "address"
+    ],
+    "human_resources#sep#employee": [
+      "locationID",
+      "gender"
+    ]
+  },
+  "How many employees work as an Account Representative?": {
+    "human_resources#sep#employee": [
+      "positionID"
+    ],
+    "human_resources#sep#position": [
+      "positionID",
+      "positiontitle"
+    ]
+  },
+  "Among the employees who are Trainees, how many of them work in New York?": {
+    "human_resources#sep#location": [
+      "locationID",
+      "state"
+    ],
+    "human_resources#sep#employee": [
+      "locationID",
+      "positionID"
+    ],
+    "human_resources#sep#position": [
+      "positionID",
+      "positiontitle"
+    ]
+  },
+  "How many employees are there in the \"Miami\" office?": {
+    "human_resources#sep#location": [
+      "locationID",
+      "locationcity"
+    ],
+    "human_resources#sep#employee": [
+      "locationID"
+    ]
+  },
+  "How many \"account representatives\" are there in Chicago with a good performance?": {
+    "human_resources#sep#location": [
+      "locationID",
+      "locationcity"
+    ],
+    "human_resources#sep#employee": [
+      "locationID",
+      "positionID",
+      "performance"
+    ],
+    "human_resources#sep#position": [
+      "positionID",
+      "positiontitle"
+    ]
+  },
+  "How many male Regional Managers are there?": {
+    "human_resources#sep#employee": [
+      "positionID",
+      "gender"
+    ],
+    "human_resources#sep#position": [
+      "positionID",
+      "positiontitle"
+    ]
+  },
+  "How many Account Representatives are there in Illinois with satisfying performance?": {
+    "human_resources#sep#location": [
+      "locationID",
+      "state"
+    ],
+    "human_resources#sep#employee": [
+      "locationID",
+      "positionID",
+      "performance"
+    ],
+    "human_resources#sep#position": [
+      "positionID",
+      "positiontitle"
+    ]
+  },
+  "How many films are in English?": {
+    "movie_3#sep#language": [
+      "language_id",
+      "name"
+    ],
+    "movie_3#sep#film": [
+      "film_id",
+      "language_id"
+    ]
+  },
+  "How many actors have starred in the film ACADEMY DINOSAUR?": {
+    "movie_3#sep#film": [
+      "film_id",
+      "title"
+    ],
+    "movie_3#sep#film_actor": [
+      "actor_id",
+      "film_id"
+    ]
+  },
+  "Among the films starring PENELOPE GUINESS, how many of them are in English?": {
+    "movie_3#sep#actor": [
+      "actor_id",
+      "first_name",
+      "last_name"
+    ],
+    "movie_3#sep#film": [
+      "film_id",
+      "language_id"
+    ],
+    "movie_3#sep#language": [
+      "name",
+      "language_id"
+    ],
+    "movie_3#sep#film_actor": [
+      "actor_id",
+      "film_id"
+    ]
+  },
+  "How many films are there under the category of \"Horror\"?": {
+    "movie_3#sep#category": [
+      "category_id",
+      "name"
+    ],
+    "movie_3#sep#film_category": [
+      "film_id",
+      "category_id"
+    ]
+  },
+  "What is the average replacement cost of the films under the category of \"Horror\"?": {
+    "movie_3#sep#category": [
+      "category_id",
+      "name"
+    ],
+    "movie_3#sep#film": [
+      "film_id",
+      "replacement_cost"
+    ],
+    "movie_3#sep#film_category": [
+      "category_id",
+      "film_id"
+    ]
+  },
+  "How many films did actor Daryl Wahlberg appear in?": {
+    "movie_3#sep#actor": [
+      "actor_id",
+      "first_name",
+      "last_name"
+    ],
+    "movie_3#sep#film_actor": [
+      "film_id",
+      "actor_id"
+    ]
+  },
+  "Give the number of documentary films.": {
+    "movie_3#sep#category": [
+      "category_id",
+      "name"
+    ],
+    "movie_3#sep#film_category": [
+      "film_id",
+      "category_id"
+    ]
+  },
+  "How many films are categorized as horror?": {
+    "movie_3#sep#category": [
+      "category_id",
+      "name"
+    ],
+    "movie_3#sep#film_category": [
+      "film_id",
+      "category_id"
+    ]
+  },
+  "Among the films with a rental duration of 7 days, how many are comedies?": {
+    "movie_3#sep#category": [
+      "category_id",
+      "name"
+    ],
+    "movie_3#sep#film": [
+      "film_id",
+      "rental_duration"
+    ],
+    "movie_3#sep#film_category": [
+      "film_id",
+      "category_id"
+    ]
+  },
+  "How many cities are there in the United States?": {
+    "movie_3#sep#country": [
+      "country_id",
+      "country"
+    ],
+    "movie_3#sep#city": [
+      "city",
+      "country_id"
+    ]
+  },
+  "Among the classic movies, how many movies have a rental rate of less than 1?": {
+    "movie_3#sep#category": [
+      "category_id",
+      "name"
+    ],
+    "movie_3#sep#film": [
+      "film_id",
+      "rental_rate"
+    ],
+    "movie_3#sep#film_category": [
+      "film_id",
+      "category_id"
+    ]
+  },
+  "How many films in the horror category were included in PG-13-rated?": {
+    "movie_3#sep#category": [
+      "category_id",
+      "name"
+    ],
+    "movie_3#sep#film": [
+      "film_id",
+      "rating"
+    ],
+    "movie_3#sep#film_category": [
+      "film_id",
+      "category_id"
+    ]
+  },
+  "Among films with a rental rate of 4.99, what is the total number of films starred by Bob Fawcett?": {
+    "movie_3#sep#actor": [
+      "actor_id",
+      "first_name",
+      "last_name"
+    ],
+    "movie_3#sep#film": [
+      "film_id",
+      "rental_rate"
+    ],
+    "movie_3#sep#film_actor": [
+      "actor_id",
+      "film_id"
+    ]
+  },
+  "Calculate the total rental rate for animation film titles.": {
+    "movie_3#sep#category": [
+      "category_id",
+      "name"
+    ],
+    "movie_3#sep#film": [
+      "rental_rate",
+      "film_id"
+    ],
+    "movie_3#sep#film_category": [
+      "film_id",
+      "category_id"
+    ]
+  },
+  "What is the average rental rate of sci-fi film titles?": {
+    "movie_3#sep#category": [
+      "category_id",
+      "name"
+    ],
+    "movie_3#sep#film": [
+      "rental_rate",
+      "film_id"
+    ],
+    "movie_3#sep#film_category": [
+      "film_id",
+      "category_id"
+    ]
+  },
+  "Determine the number of action movies available for rent.": {
+    "movie_3#sep#category": [
+      "category_id",
+      "name"
+    ],
+    "movie_3#sep#film_category": [
+      "film_id",
+      "category_id"
+    ]
+  },
+  "Identify the number of movies that starred Nick Stallone.": {
+    "movie_3#sep#actor": [
+      "actor_id",
+      "first_name",
+      "last_name"
+    ],
+    "movie_3#sep#film_actor": [
+      "film_id",
+      "actor_id"
+    ]
+  },
+  "Calculate the average rate of renting the film that Lucille Tracy got starred.": {
+    "movie_3#sep#actor": [
+      "actor_id",
+      "first_name",
+      "last_name"
+    ],
+    "movie_3#sep#film": [
+      "rental_rate",
+      "film_id"
+    ],
+    "movie_3#sep#film_actor": [
+      "actor_id",
+      "film_id"
+    ]
+  },
+  "In films with a rental rate of 2.99, how many of the films are starred by Nina Soto?": {
+    "movie_3#sep#actor": [
+      "actor_id",
+      "first_name",
+      "last_name"
+    ],
+    "movie_3#sep#film": [
+      "film_id",
+      "rental_rate"
+    ],
+    "movie_3#sep#film_actor": [
+      "film_id",
+      "actor_id"
+    ]
+  }
+}
